@@ -24,7 +24,7 @@ from urllib.parse import urljoin, urlparse
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from audit_online_availability import validate_snapshot  # noqa: E402
-from online_verify import YoJClient, clean_text, parse_submission_rows  # noqa: E402
+from online_verify import YoJClient, YoJProblemAccessDenied, clean_text, parse_submission_rows  # noqa: E402
 from yoj_context import Links, collect_problem_paths, discover_account_contexts, is_access_denied, problem_path as contextual_problem_path  # noqa: E402
 from yoj_http import classify_yoj_error, network_error  # noqa: E402
 
@@ -337,7 +337,10 @@ def fetch(client: YoJClient, limiter: RateLimiter, path: str) -> str:
 
 def fetch_problem_context(client: YoJClient, limiter: RateLimiter, problem_no: int, paths: list[str]) -> tuple[str, str]:
     for path in paths:
-        page = fetch(client, limiter, path)
+        try:
+            page = fetch(client, limiter, path)
+        except YoJProblemAccessDenied:
+            continue
         if is_access_denied(page):
             continue
         heading = re.search(r'<h1\b[^>]*>(.*?)</h1>', page, re.I | re.S)

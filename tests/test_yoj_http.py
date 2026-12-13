@@ -21,6 +21,32 @@ class TransportTests(unittest.TestCase):
     def response(self, body=b"public fixture", url=audit.PUBLIC_INDEX_URL):
         return addinfourl(io.BytesIO(body), Message(), url, 200)
 
+    def test_only_explicit_problem_403_is_a_per_problem_denial(self):
+        detail = '/index.php/index/problem/detail/pno/112/eno/99.html'
+        denied = '<!doctype html><html lang="zh-CN"><meta charset="UTF-8"><title>访问受限</title><p>无权查看或操作此题。</p></html>'
+        for path, status, body, data, expected in (
+            (detail, 403, denied, None, True),
+            (detail, 403, '<h1>Forbidden</h1>', None, False),
+            (detail, 401, denied, None, False),
+            (detail, 403, denied, {'test': 'fixture'}, False),
+            ('/index.php/index/submissions/index.html', 403, denied, None, False),
+        ):
+            with self.subTest(path=path, status=status, data=data, expected=expected):
+                headers = Message()
+                headers['Content-Type'] = 'text/html; charset=UTF-8'
+                response = io.BytesIO(body.encode())
+                error = HTTPError(online_verify.BASE + path, status, 'Forbidden', headers, response)
+                client = online_verify.YoJClient()
+                with patch.object(client.opener, 'open', side_effect=error) as request:
+                    if expected:
+                        with self.assertRaisesRegex(online_verify.YoJProblemAccessDenied, 'PROBLEM_CONTEXT_ACCESS_DENIED'):
+                            client.request(path)
+                    else:
+                        with self.assertRaisesRegex(transport.YoJNetworkError, 'YOJ_AUTH_REQUIRED'):
+                            client.request(path, data)
+                request.assert_called_once()
+                self.assertTrue(response.closed)
+
     def test_error_categories_keep_private_diagnostics_out_of_safe_error(self):
         cases = [
             (ssl.SSLCertVerificationError(1, "PRIVATE_MARKER"), "YOJ_TLS_CERTIFICATE_ERROR"),

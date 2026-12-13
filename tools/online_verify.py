@@ -64,6 +64,13 @@ def clean_text(value: str) -> str:
     return re.sub(r"\s+", " ", value).strip()
 
 
+class YoJProblemAccessDenied(ValueError):
+    """The judge explicitly refused access to a single problem."""
+
+    def __init__(self) -> None:
+        super().__init__("PROBLEM_CONTEXT_ACCESS_DENIED")
+
+
 class YoJClient:
     def __init__(self) -> None:
         self.opener = build_yoj_opener(HTTPCookieProcessor(CookieJar()))
@@ -107,7 +114,16 @@ class YoJClient:
             except OSError as exc:
                 reason = classify_yoj_error(exc)
                 if isinstance(exc, HTTPError):
-                    exc.close()
+                    with exc:
+                        if (data is None and exc.code == 403 and exc.geturl() == url
+                                and re.fullmatch(r"/index\.php/(?:index/)?problem/(?:detail|detailtk)/pno/\d+(?:/eno/\d+)?\.html", urlparse(url).path)):
+                            try:
+                                denial = exc.read(4096).decode("utf-8", errors="replace")
+                            except OSError:
+                                denial = ""
+                            if (re.search(r"<title>\s*访问受限\s*</title>", denial, re.I)
+                                    and re.search(r"<p>\s*无权查看或操作此题。\s*</p>", denial, re.I)):
+                                raise YoJProblemAccessDenied() from None
                 if reason != "YOJ_TRANSIENT_NETWORK_ERROR" or attempt >= attempts:
                     raise network_error(exc, url, attempt, phase) from None
                 time.sleep(2 * attempt)
