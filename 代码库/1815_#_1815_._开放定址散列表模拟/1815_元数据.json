@@ -1,0 +1,64 @@
+{
+  "problem": {
+    "submissionNo": "1525246",
+    "problemNo": "1815",
+    "title": "# 1815 . 开放定址散列表模拟",
+    "status": "Accepted",
+    "score": "100",
+    "language": "cpp17",
+    "submitter": "本人(已脱敏)",
+    "submissionUrl": "http://yoj.ruc.edu.cn/index.php/index/submissions/detail/subno/1525246.html",
+    "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1815.html"
+  },
+  "submission": {
+    "submissionNo": "1525246",
+    "problemNo": "1815",
+    "title": "# 1815 . 开放定址散列表模拟",
+    "status": "Accepted",
+    "score": "100",
+    "language": "cpp17",
+    "submitter": "本人(已脱敏)",
+    "submissionUrl": "http://yoj.ruc.edu.cn/index.php/index/submissions/detail/subno/1525246.html",
+    "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1815.html"
+  },
+  "source": {
+    "captureVersion": 2,
+    "capturedAt": "2026-12-13T16:20:05Z",
+    "site": "http://yoj.ruc.edu.cn",
+    "codeEndpoint": "/index.php/index/submissions/getcode.html",
+    "endpointResponse": {
+      "status": 1,
+      "tkhide": 0
+    }
+  },
+  "files": {
+    "problem": "1815_题目原文.html",
+    "submission": "1815_提交_1525246_详情.html",
+    "completeCode": "1815_提交_1525246_cpp17_完整代码.cpp",
+    "directlySubmittableCode": "1815_提交_1525246_cpp17_可提交代码.cpp",
+    "metadata": "1815_元数据.json"
+  },
+  "code": {
+    "language": "cpp17",
+    "extension": ".cpp",
+    "bytesUtf8": 3093,
+    "sha256": "03425f0625aad734b085c0735758972ddd4f7e79fb96ff8778ecb58c74fc737b",
+    "blockHandling": {
+      "status": "endpoint_returned_one_code_field",
+      "completeCodeFile": "1815_提交_1525246_cpp17_完整代码.cpp",
+      "directlySubmittableFile": "1815_提交_1525246_cpp17_可提交代码.cpp",
+      "blocks": [],
+      "note": "getcode 接口返回一个 code 字段；未猜测多框边界。"
+    },
+    "rawArchiveSha256": "03425f0625aad734b085c0735758972ddd4f7e79fb96ff8778ecb58c74fc737b",
+    "directlySubmittableSha256": "03425f0625aad734b085c0735758972ddd4f7e79fb96ff8778ecb58c74fc737b",
+    "status": "CLEANED_ONLINE_VERIFIED"
+  },
+  "publication": {
+    "status": "PUBLIC_READY",
+    "batchId": "20261213T162545Z",
+    "candidateSha256": "03425f0625aad734b085c0735758972ddd4f7e79fb96ff8778ecb58c74fc737b",
+    "submissionNo": 1555481,
+    "verifiedAt": "2026-12-13T16:25:28Z"
+  }
+}

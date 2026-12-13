@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "capturedAt": "2026-11-23T14:31:09Z",
+  "capturedAt": "2026-12-13T16:13:12Z",
   "source": "http://yoj.ruc.edu.cn/index.php/index/problem/index.html",
-  "publicCount": 465,
+  "publicCount": 479,
   "pagesFetched": 2,
-  "problemListSha256": "a1bac5e077b10ef127a314af84ed79d66fc7041c93acce0153c184c990117309",
+  "problemListSha256": "1e21853dde8edd17e60a40fa07675e2612cbd27a98ef6131b79e4a145ab5abe6",
   "records": [
     {
       "problemNo": 1,
@@ -2287,6 +2287,16 @@
       "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1726.html"
     },
     {
+      "problemNo": 1748,
+      "title": "地质信息压缩",
+      "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1748.html"
+    },
+    {
+      "problemNo": 1749,
+      "title": "寻宝先锋队",
+      "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1749.html"
+    },
+    {
       "problemNo": 1789,
       "title": "边双连通分量",
       "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1789.html"
@@ -2330,6 +2340,66 @@
       "problemNo": 1804,
       "title": "B 树的删除与下溢",
       "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1804.html"
+    },
+    {
+      "problemNo": 1805,
+      "title": "动态第 K 大元素",
+      "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1805.html"
+    },
+    {
+      "problemNo": 1806,
+      "title": "多优先级任务调度",
+      "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1806.html"
+    },
+    {
+      "problemNo": 1807,
+      "title": "最优文件合并",
+      "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1807.html"
+    },
+    {
+      "problemNo": 1808,
+      "title": "有序集合",
+      "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1808.html"
+    },
+    {
+      "problemNo": 1809,
+      "title": "最近邻差值",
+      "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1809.html"
+    },
+    {
+      "problemNo": 1810,
+      "title": "空闲区间",
+      "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1810.html"
+    },
+    {
+      "problemNo": 1811,
+      "title": "线性时间寻找第 K 小元素",
+      "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1811.html"
+    },
+    {
+      "problemNo": 1812,
+      "title": "寻找最小的 K 个元素",
+      "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1812.html"
+    },
+    {
+      "problemNo": 1813,
+      "title": "二维最近邻查询",
+      "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1813.html"
+    },
+    {
+      "problemNo": 1814,
+      "title": "二维矩形范围统计",
+      "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1814.html"
+    },
+    {
+      "problemNo": 1815,
+      "title": "开放定址散列表模拟",
+      "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1815.html"
+    },
+    {
+      "problemNo": 1872,
+      "title": "锦标赛树排序",
+      "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1872.html"
     }
   ]
 }

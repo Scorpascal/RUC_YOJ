@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "purpose": "offline build; only explicit PUBLIC_READY records are public releases",
   "generatedFrom": "代码库/AC抓取清单.json",
-  "capturedAt": "2026-11-23T14:31:10Z",
-  "generatedRecords": 521,
+  "capturedAt": "2026-12-13T16:20:05Z",
+  "generatedRecords": 535,
   "records": [
     {
       "problemNo": "1",
@@ -33151,6 +33151,139 @@
       }
     },
     {
+      "problemNo": "1748",
+      "title": "# 1748 . 地质信息压缩",
+      "folder": "1748_#_1748_._地质信息压缩",
+      "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1748.html",
+      "limits": {
+        "source": "problem_statement",
+        "time": "1000 ms",
+        "memory": "256MiB"
+      },
+      "language": "cpp17",
+      "archive": {
+        "status": "RAW_CAPTURED",
+        "submissionNo": "1555449",
+        "capturedAt": "2026-12-13T16:20:05Z",
+        "sourceSha256": "952fc87f9a9c4d8d0c1332d77abe8cb1cba09647211e149aefe5d372098eb94e",
+        "recordedSha256": "952fc87f9a9c4d8d0c1332d77abe8cb1cba09647211e149aefe5d372098eb94e",
+        "sourceHashMatchesMetadata": true,
+        "metadata": "代码库/1748_#_1748_._地质信息压缩/1748_元数据.json",
+        "completeCode": "代码库/1748_#_1748_._地质信息压缩/1748_提交_1555449_cpp17_完整代码.cpp",
+        "directlySubmittableCode": "代码库/1748_#_1748_._地质信息压缩/1748_提交_1555449_cpp17_可提交代码.cpp",
+        "acceptedRun": {
+          "source": "submission_detail",
+          "status": "Accepted",
+          "score": "100",
+          "language": "cpp17",
+          "time": "未记录",
+          "memory": "未记录"
+        },
+        "blockHandling": {
+          "status": "endpoint_returned_one_code_field",
+          "completeCodeFile": "1748_提交_1555449_cpp17_完整代码.cpp",
+          "directlySubmittableFile": "1748_提交_1555449_cpp17_可提交代码.cpp",
+          "blocks": [],
+          "note": "getcode 接口返回一个 code 字段；未猜测多框边界。"
+        }
+      },
+      "public": {
+        "status": "PUBLIC_READY",
+        "publish": true,
+        "statement": "题解/1748_#_1748_._地质信息压缩/1748_题目.md",
+        "cleanCode": "代码库/1748_#_1748_._地质信息压缩/1748_提交_1555449_cpp17_完整代码.cpp",
+        "directlySubmittableCode": "代码库/1748_#_1748_._地质信息压缩/1748_提交_1555449_cpp17_可提交代码.cpp",
+        "onlineVerification": "ONLINE_ACCEPTED",
+        "onlineVerificationNote": "",
+        "verifiedAt": "2026-12-13T16:22:19Z",
+        "verifiedSubmissionNo": "1555466",
+        "codeSha256": "952fc87f9a9c4d8d0c1332d77abe8cb1cba09647211e149aefe5d372098eb94e"
+      },
+      "statement": {
+        "status": "CONVERTED_FROM_HTML_SNAPSHOT",
+        "formulaCount": 0,
+        "imageCount": 0,
+        "imageUrls": [],
+        "imageAssets": [],
+        "imageLocalCount": 0,
+        "assets": [],
+        "warnings": []
+      }
+    },
+    {
+      "problemNo": "1749",
+      "title": "# 1749 . 寻宝先锋队",
+      "folder": "1749_#_1749_._寻宝先锋队",
+      "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1749.html",
+      "limits": {
+        "source": "problem_statement",
+        "time": "1000 ms",
+        "memory": "256MiB"
+      },
+      "language": "cpp17",
+      "archive": {
+        "status": "RAW_CAPTURED",
+        "submissionNo": "1555450",
+        "capturedAt": "2026-12-13T16:20:05Z",
+        "sourceSha256": "c8b79f0800722121df8c697497a47c99e6e17a016c9d07f126f5d8073a6592d1",
+        "recordedSha256": "c8b79f0800722121df8c697497a47c99e6e17a016c9d07f126f5d8073a6592d1",
+        "sourceHashMatchesMetadata": true,
+        "metadata": "代码库/1749_#_1749_._寻宝先锋队/1749_元数据.json",
+        "completeCode": "代码库/1749_#_1749_._寻宝先锋队/1749_提交_1555450_cpp17_完整代码.cpp",
+        "directlySubmittableCode": "代码库/1749_#_1749_._寻宝先锋队/1749_提交_1555450_cpp17_可提交代码.cpp",
+        "acceptedRun": {
+          "source": "submission_detail",
+          "status": "Accepted",
+          "score": "100",
+          "language": "cpp17",
+          "time": "未记录",
+          "memory": "未记录"
+        },
+        "blockHandling": {
+          "status": "endpoint_returned_one_code_field",
+          "completeCodeFile": "1749_提交_1555450_cpp17_完整代码.cpp",
+          "directlySubmittableFile": "1749_提交_1555450_cpp17_可提交代码.cpp",
+          "blocks": [],
+          "note": "getcode 接口返回一个 code 字段；未猜测多框边界。"
+        }
+      },
+      "public": {
+        "status": "PUBLIC_READY",
+        "publish": true,
+        "statement": "题解/1749_#_1749_._寻宝先锋队/1749_题目.md",
+        "cleanCode": "代码库/1749_#_1749_._寻宝先锋队/1749_提交_1555450_cpp17_完整代码.cpp",
+        "directlySubmittableCode": "代码库/1749_#_1749_._寻宝先锋队/1749_提交_1555450_cpp17_可提交代码.cpp",
+        "onlineVerification": "ONLINE_ACCEPTED",
+        "onlineVerificationNote": "",
+        "verifiedAt": "2026-12-13T16:22:35Z",
+        "verifiedSubmissionNo": "1555467",
+        "codeSha256": "c8b79f0800722121df8c697497a47c99e6e17a016c9d07f126f5d8073a6592d1"
+      },
+      "statement": {
+        "status": "CONVERTED_FROM_HTML_SNAPSHOT",
+        "formulaCount": 0,
+        "imageCount": 1,
+        "imageUrls": [
+          "http://yoj.ruc.edu.cn/Uploads/images/yanggang/6ae9a95936081.png"
+        ],
+        "imageAssets": [
+          {
+            "url": "http://yoj.ruc.edu.cn/Uploads/images/yanggang/6ae9a95936081.png",
+            "label": "题面图片",
+            "filename": "img_01_6ae9a95936081.png",
+            "relativePath": "assets/img_01_6ae9a95936081.png",
+            "status": "CACHED",
+            "bytes": 333147,
+            "sha256": "a38bb227aa7a3d22c7a3da6a7d0400276e7d99bbf8c01ef6f9bb24a318a43b53",
+            "error": ""
+          }
+        ],
+        "imageLocalCount": 1,
+        "assets": [],
+        "warnings": []
+      }
+    },
+    {
       "problemNo": "1789",
       "title": "# 1789 . 边双连通分量",
       "folder": "1789_#_1789_._边双连通分量",
@@ -33678,6 +33811,726 @@
         "verifiedAt": "2026-11-23T14:35:15Z",
         "verifiedSubmissionNo": "1520561",
         "codeSha256": "63c4213d168943ca57297657373b70e49b6bd792abcbb3b2f925806ac26aa678"
+      },
+      "statement": {
+        "status": "CONVERTED_FROM_HTML_SNAPSHOT",
+        "formulaCount": 0,
+        "imageCount": 0,
+        "imageUrls": [],
+        "imageAssets": [],
+        "imageLocalCount": 0,
+        "assets": [],
+        "warnings": []
+      }
+    },
+    {
+      "problemNo": "1805",
+      "title": "# 1805 . 动态第 K 大元素",
+      "folder": "1805_#_1805_._动态第_K_大元素",
+      "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1805.html",
+      "limits": {
+        "source": "problem_statement",
+        "time": "1000 ms",
+        "memory": "256MiB"
+      },
+      "language": "cpp17",
+      "archive": {
+        "status": "RAW_CAPTURED",
+        "submissionNo": "1525225",
+        "capturedAt": "2026-12-13T16:20:05Z",
+        "sourceSha256": "7088609c178d84b869ad010a668bc709d1e6b558d5501174cc0595d917cf21dd",
+        "recordedSha256": "7088609c178d84b869ad010a668bc709d1e6b558d5501174cc0595d917cf21dd",
+        "sourceHashMatchesMetadata": true,
+        "metadata": "代码库/1805_#_1805_._动态第_K_大元素/1805_元数据.json",
+        "completeCode": "代码库/1805_#_1805_._动态第_K_大元素/1805_提交_1525225_cpp17_完整代码.cpp",
+        "directlySubmittableCode": "代码库/1805_#_1805_._动态第_K_大元素/1805_提交_1525225_cpp17_可提交代码.cpp",
+        "acceptedRun": {
+          "source": "submission_detail",
+          "status": "Accepted",
+          "score": "100",
+          "language": "cpp17",
+          "time": "未记录",
+          "memory": "未记录"
+        },
+        "blockHandling": {
+          "status": "endpoint_returned_one_code_field",
+          "completeCodeFile": "1805_提交_1525225_cpp17_完整代码.cpp",
+          "directlySubmittableFile": "1805_提交_1525225_cpp17_可提交代码.cpp",
+          "blocks": [],
+          "note": "getcode 接口返回一个 code 字段；未猜测多框边界。"
+        }
+      },
+      "public": {
+        "status": "PUBLIC_READY",
+        "publish": true,
+        "statement": "题解/1805_#_1805_._动态第_K_大元素/1805_题目.md",
+        "cleanCode": "代码库/1805_#_1805_._动态第_K_大元素/1805_提交_1525225_cpp17_完整代码.cpp",
+        "directlySubmittableCode": "代码库/1805_#_1805_._动态第_K_大元素/1805_提交_1525225_cpp17_可提交代码.cpp",
+        "onlineVerification": "ONLINE_ACCEPTED",
+        "onlineVerificationNote": "",
+        "verifiedAt": "2026-12-13T16:22:50Z",
+        "verifiedSubmissionNo": "1555468",
+        "codeSha256": "7088609c178d84b869ad010a668bc709d1e6b558d5501174cc0595d917cf21dd"
+      },
+      "statement": {
+        "status": "CONVERTED_FROM_HTML_SNAPSHOT",
+        "formulaCount": 0,
+        "imageCount": 0,
+        "imageUrls": [],
+        "imageAssets": [],
+        "imageLocalCount": 0,
+        "assets": [],
+        "warnings": []
+      }
+    },
+    {
+      "problemNo": "1806",
+      "title": "# 1806 . 多优先级任务调度",
+      "folder": "1806_#_1806_._多优先级任务调度",
+      "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1806.html",
+      "limits": {
+        "source": "problem_statement",
+        "time": "1000 ms",
+        "memory": "256MiB"
+      },
+      "language": "cpp17",
+      "archive": {
+        "status": "RAW_CAPTURED",
+        "submissionNo": "1525226",
+        "capturedAt": "2026-12-13T16:20:05Z",
+        "sourceSha256": "a7d92a45a35789b15939aa27ce14771d7bc9e1911d6b746cca110216f899bc7e",
+        "recordedSha256": "a7d92a45a35789b15939aa27ce14771d7bc9e1911d6b746cca110216f899bc7e",
+        "sourceHashMatchesMetadata": true,
+        "metadata": "代码库/1806_#_1806_._多优先级任务调度/1806_元数据.json",
+        "completeCode": "代码库/1806_#_1806_._多优先级任务调度/1806_提交_1525226_cpp17_完整代码.cpp",
+        "directlySubmittableCode": "代码库/1806_#_1806_._多优先级任务调度/1806_提交_1525226_cpp17_可提交代码.cpp",
+        "acceptedRun": {
+          "source": "submission_detail",
+          "status": "Accepted",
+          "score": "100",
+          "language": "cpp17",
+          "time": "未记录",
+          "memory": "未记录"
+        },
+        "blockHandling": {
+          "status": "endpoint_returned_one_code_field",
+          "completeCodeFile": "1806_提交_1525226_cpp17_完整代码.cpp",
+          "directlySubmittableFile": "1806_提交_1525226_cpp17_可提交代码.cpp",
+          "blocks": [],
+          "note": "getcode 接口返回一个 code 字段；未猜测多框边界。"
+        }
+      },
+      "public": {
+        "status": "PUBLIC_READY",
+        "publish": true,
+        "statement": "题解/1806_#_1806_._多优先级任务调度/1806_题目.md",
+        "cleanCode": "代码库/1806_#_1806_._多优先级任务调度/1806_提交_1525226_cpp17_完整代码.cpp",
+        "directlySubmittableCode": "代码库/1806_#_1806_._多优先级任务调度/1806_提交_1525226_cpp17_可提交代码.cpp",
+        "onlineVerification": "ONLINE_ACCEPTED",
+        "onlineVerificationNote": "",
+        "verifiedAt": "2026-12-13T16:23:06Z",
+        "verifiedSubmissionNo": "1555469",
+        "codeSha256": "a7d92a45a35789b15939aa27ce14771d7bc9e1911d6b746cca110216f899bc7e"
+      },
+      "statement": {
+        "status": "CONVERTED_FROM_HTML_SNAPSHOT",
+        "formulaCount": 0,
+        "imageCount": 0,
+        "imageUrls": [],
+        "imageAssets": [],
+        "imageLocalCount": 0,
+        "assets": [],
+        "warnings": []
+      }
+    },
+    {
+      "problemNo": "1807",
+      "title": "# 1807 . 最优文件合并",
+      "folder": "1807_#_1807_._最优文件合并",
+      "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1807.html",
+      "limits": {
+        "source": "problem_statement",
+        "time": "1000 ms",
+        "memory": "256MiB"
+      },
+      "language": "cpp17",
+      "archive": {
+        "status": "RAW_CAPTURED",
+        "submissionNo": "1525229",
+        "capturedAt": "2026-12-13T16:20:05Z",
+        "sourceSha256": "0639e1ec6617063c027bbf18b76feecf02a52c60bc389de5d28b4c35c73f97fe",
+        "recordedSha256": "0639e1ec6617063c027bbf18b76feecf02a52c60bc389de5d28b4c35c73f97fe",
+        "sourceHashMatchesMetadata": true,
+        "metadata": "代码库/1807_#_1807_._最优文件合并/1807_元数据.json",
+        "completeCode": "代码库/1807_#_1807_._最优文件合并/1807_提交_1525229_cpp17_完整代码.cpp",
+        "directlySubmittableCode": "代码库/1807_#_1807_._最优文件合并/1807_提交_1525229_cpp17_可提交代码.cpp",
+        "acceptedRun": {
+          "source": "submission_detail",
+          "status": "Accepted",
+          "score": "100",
+          "language": "cpp17",
+          "time": "未记录",
+          "memory": "未记录"
+        },
+        "blockHandling": {
+          "status": "endpoint_returned_one_code_field",
+          "completeCodeFile": "1807_提交_1525229_cpp17_完整代码.cpp",
+          "directlySubmittableFile": "1807_提交_1525229_cpp17_可提交代码.cpp",
+          "blocks": [],
+          "note": "getcode 接口返回一个 code 字段；未猜测多框边界。"
+        }
+      },
+      "public": {
+        "status": "PUBLIC_READY",
+        "publish": true,
+        "statement": "题解/1807_#_1807_._最优文件合并/1807_题目.md",
+        "cleanCode": "代码库/1807_#_1807_._最优文件合并/1807_提交_1525229_cpp17_完整代码.cpp",
+        "directlySubmittableCode": "代码库/1807_#_1807_._最优文件合并/1807_提交_1525229_cpp17_可提交代码.cpp",
+        "onlineVerification": "ONLINE_ACCEPTED",
+        "onlineVerificationNote": "",
+        "verifiedAt": "2026-12-13T16:23:22Z",
+        "verifiedSubmissionNo": "1555471",
+        "codeSha256": "0639e1ec6617063c027bbf18b76feecf02a52c60bc389de5d28b4c35c73f97fe"
+      },
+      "statement": {
+        "status": "CONVERTED_FROM_HTML_SNAPSHOT",
+        "formulaCount": 0,
+        "imageCount": 0,
+        "imageUrls": [],
+        "imageAssets": [],
+        "imageLocalCount": 0,
+        "assets": [],
+        "warnings": []
+      }
+    },
+    {
+      "problemNo": "1808",
+      "title": "# 1808 . 有序集合",
+      "folder": "1808_#_1808_._有序集合",
+      "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1808.html",
+      "limits": {
+        "source": "problem_statement",
+        "time": "1000 ms",
+        "memory": "256MiB"
+      },
+      "language": "cpp17",
+      "archive": {
+        "status": "RAW_CAPTURED",
+        "submissionNo": "1525230",
+        "capturedAt": "2026-12-13T16:20:05Z",
+        "sourceSha256": "0869628c0351272787709ca99b0c390d69e4b25ab67e6f148ed2ee08a851e12d",
+        "recordedSha256": "0869628c0351272787709ca99b0c390d69e4b25ab67e6f148ed2ee08a851e12d",
+        "sourceHashMatchesMetadata": true,
+        "metadata": "代码库/1808_#_1808_._有序集合/1808_元数据.json",
+        "completeCode": "代码库/1808_#_1808_._有序集合/1808_提交_1525230_cpp17_完整代码.cpp",
+        "directlySubmittableCode": "代码库/1808_#_1808_._有序集合/1808_提交_1525230_cpp17_可提交代码.cpp",
+        "acceptedRun": {
+          "source": "submission_detail",
+          "status": "Accepted",
+          "score": "100",
+          "language": "cpp17",
+          "time": "未记录",
+          "memory": "未记录"
+        },
+        "blockHandling": {
+          "status": "endpoint_returned_one_code_field",
+          "completeCodeFile": "1808_提交_1525230_cpp17_完整代码.cpp",
+          "directlySubmittableFile": "1808_提交_1525230_cpp17_可提交代码.cpp",
+          "blocks": [],
+          "note": "getcode 接口返回一个 code 字段；未猜测多框边界。"
+        }
+      },
+      "public": {
+        "status": "PUBLIC_READY",
+        "publish": true,
+        "statement": "题解/1808_#_1808_._有序集合/1808_题目.md",
+        "cleanCode": "代码库/1808_#_1808_._有序集合/1808_提交_1525230_cpp17_完整代码.cpp",
+        "directlySubmittableCode": "代码库/1808_#_1808_._有序集合/1808_提交_1525230_cpp17_可提交代码.cpp",
+        "onlineVerification": "ONLINE_ACCEPTED",
+        "onlineVerificationNote": "",
+        "verifiedAt": "2026-12-13T16:23:38Z",
+        "verifiedSubmissionNo": "1555472",
+        "codeSha256": "0869628c0351272787709ca99b0c390d69e4b25ab67e6f148ed2ee08a851e12d"
+      },
+      "statement": {
+        "status": "CONVERTED_FROM_HTML_SNAPSHOT",
+        "formulaCount": 0,
+        "imageCount": 0,
+        "imageUrls": [],
+        "imageAssets": [],
+        "imageLocalCount": 0,
+        "assets": [],
+        "warnings": []
+      }
+    },
+    {
+      "problemNo": "1809",
+      "title": "# 1809 . 最近邻差值",
+      "folder": "1809_#_1809_._最近邻差值",
+      "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1809.html",
+      "limits": {
+        "source": "problem_statement",
+        "time": "1000 ms",
+        "memory": "256MiB"
+      },
+      "language": "cpp17",
+      "archive": {
+        "status": "RAW_CAPTURED",
+        "submissionNo": "1525232",
+        "capturedAt": "2026-12-13T16:20:05Z",
+        "sourceSha256": "1eace520d3aca2ef06208466780e43ba581c32277d7ae7243280a445c44f2d12",
+        "recordedSha256": "1eace520d3aca2ef06208466780e43ba581c32277d7ae7243280a445c44f2d12",
+        "sourceHashMatchesMetadata": true,
+        "metadata": "代码库/1809_#_1809_._最近邻差值/1809_元数据.json",
+        "completeCode": "代码库/1809_#_1809_._最近邻差值/1809_提交_1525232_cpp17_完整代码.cpp",
+        "directlySubmittableCode": "代码库/1809_#_1809_._最近邻差值/1809_提交_1525232_cpp17_可提交代码.cpp",
+        "acceptedRun": {
+          "source": "submission_detail",
+          "status": "Accepted",
+          "score": "100",
+          "language": "cpp17",
+          "time": "未记录",
+          "memory": "未记录"
+        },
+        "blockHandling": {
+          "status": "endpoint_returned_one_code_field",
+          "completeCodeFile": "1809_提交_1525232_cpp17_完整代码.cpp",
+          "directlySubmittableFile": "1809_提交_1525232_cpp17_可提交代码.cpp",
+          "blocks": [],
+          "note": "getcode 接口返回一个 code 字段；未猜测多框边界。"
+        }
+      },
+      "public": {
+        "status": "PUBLIC_READY",
+        "publish": true,
+        "statement": "题解/1809_#_1809_._最近邻差值/1809_题目.md",
+        "cleanCode": "代码库/1809_#_1809_._最近邻差值/1809_提交_1525232_cpp17_完整代码.cpp",
+        "directlySubmittableCode": "代码库/1809_#_1809_._最近邻差值/1809_提交_1525232_cpp17_可提交代码.cpp",
+        "onlineVerification": "ONLINE_ACCEPTED",
+        "onlineVerificationNote": "",
+        "verifiedAt": "2026-12-13T16:23:53Z",
+        "verifiedSubmissionNo": "1555473",
+        "codeSha256": "1eace520d3aca2ef06208466780e43ba581c32277d7ae7243280a445c44f2d12"
+      },
+      "statement": {
+        "status": "CONVERTED_FROM_HTML_SNAPSHOT",
+        "formulaCount": 0,
+        "imageCount": 0,
+        "imageUrls": [],
+        "imageAssets": [],
+        "imageLocalCount": 0,
+        "assets": [],
+        "warnings": []
+      }
+    },
+    {
+      "problemNo": "1810",
+      "title": "# 1810 . 空闲区间",
+      "folder": "1810_#_1810_._空闲区间",
+      "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1810.html",
+      "limits": {
+        "source": "problem_statement",
+        "time": "1000 ms",
+        "memory": "256MiB"
+      },
+      "language": "cpp17",
+      "archive": {
+        "status": "RAW_CAPTURED",
+        "submissionNo": "1525233",
+        "capturedAt": "2026-12-13T16:20:05Z",
+        "sourceSha256": "97c6036f516477dd962f397925f162e946b016a16e6128f1206edc5c0cf7f2af",
+        "recordedSha256": "97c6036f516477dd962f397925f162e946b016a16e6128f1206edc5c0cf7f2af",
+        "sourceHashMatchesMetadata": true,
+        "metadata": "代码库/1810_#_1810_._空闲区间/1810_元数据.json",
+        "completeCode": "代码库/1810_#_1810_._空闲区间/1810_提交_1525233_cpp17_完整代码.cpp",
+        "directlySubmittableCode": "代码库/1810_#_1810_._空闲区间/1810_提交_1525233_cpp17_可提交代码.cpp",
+        "acceptedRun": {
+          "source": "submission_detail",
+          "status": "Accepted",
+          "score": "100",
+          "language": "cpp17",
+          "time": "未记录",
+          "memory": "未记录"
+        },
+        "blockHandling": {
+          "status": "endpoint_returned_one_code_field",
+          "completeCodeFile": "1810_提交_1525233_cpp17_完整代码.cpp",
+          "directlySubmittableFile": "1810_提交_1525233_cpp17_可提交代码.cpp",
+          "blocks": [],
+          "note": "getcode 接口返回一个 code 字段；未猜测多框边界。"
+        }
+      },
+      "public": {
+        "status": "PUBLIC_READY",
+        "publish": true,
+        "statement": "题解/1810_#_1810_._空闲区间/1810_题目.md",
+        "cleanCode": "代码库/1810_#_1810_._空闲区间/1810_提交_1525233_cpp17_完整代码.cpp",
+        "directlySubmittableCode": "代码库/1810_#_1810_._空闲区间/1810_提交_1525233_cpp17_可提交代码.cpp",
+        "onlineVerification": "ONLINE_ACCEPTED",
+        "onlineVerificationNote": "",
+        "verifiedAt": "2026-12-13T16:24:09Z",
+        "verifiedSubmissionNo": "1555476",
+        "codeSha256": "97c6036f516477dd962f397925f162e946b016a16e6128f1206edc5c0cf7f2af"
+      },
+      "statement": {
+        "status": "CONVERTED_FROM_HTML_SNAPSHOT",
+        "formulaCount": 0,
+        "imageCount": 0,
+        "imageUrls": [],
+        "imageAssets": [],
+        "imageLocalCount": 0,
+        "assets": [],
+        "warnings": []
+      }
+    },
+    {
+      "problemNo": "1811",
+      "title": "# 1811 . 线性时间寻找第 K 小元素",
+      "folder": "1811_#_1811_._线性时间寻找第_K_小元素",
+      "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1811.html",
+      "limits": {
+        "source": "problem_statement",
+        "time": "1000 ms",
+        "memory": "256MiB"
+      },
+      "language": "cpp17",
+      "archive": {
+        "status": "RAW_CAPTURED",
+        "submissionNo": "1525240",
+        "capturedAt": "2026-12-13T16:20:05Z",
+        "sourceSha256": "4a0c9ed75855a09a396eead02ec4d2fd5c5c5e080f4c0d6a1b7f5de27001abde",
+        "recordedSha256": "4a0c9ed75855a09a396eead02ec4d2fd5c5c5e080f4c0d6a1b7f5de27001abde",
+        "sourceHashMatchesMetadata": true,
+        "metadata": "代码库/1811_#_1811_._线性时间寻找第_K_小元素/1811_元数据.json",
+        "completeCode": "代码库/1811_#_1811_._线性时间寻找第_K_小元素/1811_提交_1525240_cpp17_完整代码.cpp",
+        "directlySubmittableCode": "代码库/1811_#_1811_._线性时间寻找第_K_小元素/1811_提交_1525240_cpp17_可提交代码.cpp",
+        "acceptedRun": {
+          "source": "submission_detail",
+          "status": "Accepted",
+          "score": "100",
+          "language": "cpp17",
+          "time": "未记录",
+          "memory": "未记录"
+        },
+        "blockHandling": {
+          "status": "endpoint_returned_one_code_field",
+          "completeCodeFile": "1811_提交_1525240_cpp17_完整代码.cpp",
+          "directlySubmittableFile": "1811_提交_1525240_cpp17_可提交代码.cpp",
+          "blocks": [],
+          "note": "getcode 接口返回一个 code 字段；未猜测多框边界。"
+        }
+      },
+      "public": {
+        "status": "PUBLIC_READY",
+        "publish": true,
+        "statement": "题解/1811_#_1811_._线性时间寻找第_K_小元素/1811_题目.md",
+        "cleanCode": "代码库/1811_#_1811_._线性时间寻找第_K_小元素/1811_提交_1525240_cpp17_完整代码.cpp",
+        "directlySubmittableCode": "代码库/1811_#_1811_._线性时间寻找第_K_小元素/1811_提交_1525240_cpp17_可提交代码.cpp",
+        "onlineVerification": "ONLINE_ACCEPTED",
+        "onlineVerificationNote": "",
+        "verifiedAt": "2026-12-13T16:24:25Z",
+        "verifiedSubmissionNo": "1555477",
+        "codeSha256": "4a0c9ed75855a09a396eead02ec4d2fd5c5c5e080f4c0d6a1b7f5de27001abde"
+      },
+      "statement": {
+        "status": "CONVERTED_FROM_HTML_SNAPSHOT",
+        "formulaCount": 0,
+        "imageCount": 0,
+        "imageUrls": [],
+        "imageAssets": [],
+        "imageLocalCount": 0,
+        "assets": [],
+        "warnings": []
+      }
+    },
+    {
+      "problemNo": "1812",
+      "title": "# 1812 . 寻找最小的 K 个元素",
+      "folder": "1812_#_1812_._寻找最小的_K_个元素",
+      "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1812.html",
+      "limits": {
+        "source": "problem_statement",
+        "time": "1000 ms",
+        "memory": "256MiB"
+      },
+      "language": "cpp17",
+      "archive": {
+        "status": "RAW_CAPTURED",
+        "submissionNo": "1525242",
+        "capturedAt": "2026-12-13T16:20:05Z",
+        "sourceSha256": "2411c40339d1e09b85b5b2957ff4d92093cfe2d7fc76512bbe522db41d8c3d10",
+        "recordedSha256": "2411c40339d1e09b85b5b2957ff4d92093cfe2d7fc76512bbe522db41d8c3d10",
+        "sourceHashMatchesMetadata": true,
+        "metadata": "代码库/1812_#_1812_._寻找最小的_K_个元素/1812_元数据.json",
+        "completeCode": "代码库/1812_#_1812_._寻找最小的_K_个元素/1812_提交_1525242_cpp17_完整代码.cpp",
+        "directlySubmittableCode": "代码库/1812_#_1812_._寻找最小的_K_个元素/1812_提交_1525242_cpp17_可提交代码.cpp",
+        "acceptedRun": {
+          "source": "submission_detail",
+          "status": "Accepted",
+          "score": "100",
+          "language": "cpp17",
+          "time": "未记录",
+          "memory": "未记录"
+        },
+        "blockHandling": {
+          "status": "endpoint_returned_one_code_field",
+          "completeCodeFile": "1812_提交_1525242_cpp17_完整代码.cpp",
+          "directlySubmittableFile": "1812_提交_1525242_cpp17_可提交代码.cpp",
+          "blocks": [],
+          "note": "getcode 接口返回一个 code 字段；未猜测多框边界。"
+        }
+      },
+      "public": {
+        "status": "PUBLIC_READY",
+        "publish": true,
+        "statement": "题解/1812_#_1812_._寻找最小的_K_个元素/1812_题目.md",
+        "cleanCode": "代码库/1812_#_1812_._寻找最小的_K_个元素/1812_提交_1525242_cpp17_完整代码.cpp",
+        "directlySubmittableCode": "代码库/1812_#_1812_._寻找最小的_K_个元素/1812_提交_1525242_cpp17_可提交代码.cpp",
+        "onlineVerification": "ONLINE_ACCEPTED",
+        "onlineVerificationNote": "",
+        "verifiedAt": "2026-12-13T16:24:41Z",
+        "verifiedSubmissionNo": "1555478",
+        "codeSha256": "2411c40339d1e09b85b5b2957ff4d92093cfe2d7fc76512bbe522db41d8c3d10"
+      },
+      "statement": {
+        "status": "CONVERTED_FROM_HTML_SNAPSHOT",
+        "formulaCount": 0,
+        "imageCount": 0,
+        "imageUrls": [],
+        "imageAssets": [],
+        "imageLocalCount": 0,
+        "assets": [],
+        "warnings": []
+      }
+    },
+    {
+      "problemNo": "1813",
+      "title": "# 1813 . 二维最近邻查询",
+      "folder": "1813_#_1813_._二维最近邻查询",
+      "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1813.html",
+      "limits": {
+        "source": "problem_statement",
+        "time": "1000 ms",
+        "memory": "256MiB"
+      },
+      "language": "cpp17",
+      "archive": {
+        "status": "RAW_CAPTURED",
+        "submissionNo": "1525244",
+        "capturedAt": "2026-12-13T16:20:05Z",
+        "sourceSha256": "e56d28420c5a1cc00402f64dbe343c006075eb90974a85613b2921db4bf10f2b",
+        "recordedSha256": "e56d28420c5a1cc00402f64dbe343c006075eb90974a85613b2921db4bf10f2b",
+        "sourceHashMatchesMetadata": true,
+        "metadata": "代码库/1813_#_1813_._二维最近邻查询/1813_元数据.json",
+        "completeCode": "代码库/1813_#_1813_._二维最近邻查询/1813_提交_1525244_cpp17_完整代码.cpp",
+        "directlySubmittableCode": "代码库/1813_#_1813_._二维最近邻查询/1813_提交_1525244_cpp17_可提交代码.cpp",
+        "acceptedRun": {
+          "source": "submission_detail",
+          "status": "Accepted",
+          "score": "100",
+          "language": "cpp17",
+          "time": "未记录",
+          "memory": "未记录"
+        },
+        "blockHandling": {
+          "status": "endpoint_returned_one_code_field",
+          "completeCodeFile": "1813_提交_1525244_cpp17_完整代码.cpp",
+          "directlySubmittableFile": "1813_提交_1525244_cpp17_可提交代码.cpp",
+          "blocks": [],
+          "note": "getcode 接口返回一个 code 字段；未猜测多框边界。"
+        }
+      },
+      "public": {
+        "status": "PUBLIC_READY",
+        "publish": true,
+        "statement": "题解/1813_#_1813_._二维最近邻查询/1813_题目.md",
+        "cleanCode": "代码库/1813_#_1813_._二维最近邻查询/1813_提交_1525244_cpp17_完整代码.cpp",
+        "directlySubmittableCode": "代码库/1813_#_1813_._二维最近邻查询/1813_提交_1525244_cpp17_可提交代码.cpp",
+        "onlineVerification": "ONLINE_ACCEPTED",
+        "onlineVerificationNote": "",
+        "verifiedAt": "2026-12-13T16:24:57Z",
+        "verifiedSubmissionNo": "1555479",
+        "codeSha256": "e56d28420c5a1cc00402f64dbe343c006075eb90974a85613b2921db4bf10f2b"
+      },
+      "statement": {
+        "status": "CONVERTED_FROM_HTML_SNAPSHOT",
+        "formulaCount": 0,
+        "imageCount": 0,
+        "imageUrls": [],
+        "imageAssets": [],
+        "imageLocalCount": 0,
+        "assets": [],
+        "warnings": []
+      }
+    },
+    {
+      "problemNo": "1814",
+      "title": "# 1814 . 二维矩形范围统计",
+      "folder": "1814_#_1814_._二维矩形范围统计",
+      "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1814.html",
+      "limits": {
+        "source": "problem_statement",
+        "time": "1000 ms",
+        "memory": "256MiB"
+      },
+      "language": "cpp17",
+      "archive": {
+        "status": "RAW_CAPTURED",
+        "submissionNo": "1525245",
+        "capturedAt": "2026-12-13T16:20:05Z",
+        "sourceSha256": "dbd094225cb1a4cbce066a57f0ddfb62b01e90fcb616d7fd18255094603a1750",
+        "recordedSha256": "dbd094225cb1a4cbce066a57f0ddfb62b01e90fcb616d7fd18255094603a1750",
+        "sourceHashMatchesMetadata": true,
+        "metadata": "代码库/1814_#_1814_._二维矩形范围统计/1814_元数据.json",
+        "completeCode": "代码库/1814_#_1814_._二维矩形范围统计/1814_提交_1525245_cpp17_完整代码.cpp",
+        "directlySubmittableCode": "代码库/1814_#_1814_._二维矩形范围统计/1814_提交_1525245_cpp17_可提交代码.cpp",
+        "acceptedRun": {
+          "source": "submission_detail",
+          "status": "Accepted",
+          "score": "100",
+          "language": "cpp17",
+          "time": "未记录",
+          "memory": "未记录"
+        },
+        "blockHandling": {
+          "status": "endpoint_returned_one_code_field",
+          "completeCodeFile": "1814_提交_1525245_cpp17_完整代码.cpp",
+          "directlySubmittableFile": "1814_提交_1525245_cpp17_可提交代码.cpp",
+          "blocks": [],
+          "note": "getcode 接口返回一个 code 字段；未猜测多框边界。"
+        }
+      },
+      "public": {
+        "status": "PUBLIC_READY",
+        "publish": true,
+        "statement": "题解/1814_#_1814_._二维矩形范围统计/1814_题目.md",
+        "cleanCode": "代码库/1814_#_1814_._二维矩形范围统计/1814_提交_1525245_cpp17_完整代码.cpp",
+        "directlySubmittableCode": "代码库/1814_#_1814_._二维矩形范围统计/1814_提交_1525245_cpp17_可提交代码.cpp",
+        "onlineVerification": "ONLINE_ACCEPTED",
+        "onlineVerificationNote": "",
+        "verifiedAt": "2026-12-13T16:25:13Z",
+        "verifiedSubmissionNo": "1555480",
+        "codeSha256": "dbd094225cb1a4cbce066a57f0ddfb62b01e90fcb616d7fd18255094603a1750"
+      },
+      "statement": {
+        "status": "CONVERTED_FROM_HTML_SNAPSHOT",
+        "formulaCount": 0,
+        "imageCount": 0,
+        "imageUrls": [],
+        "imageAssets": [],
+        "imageLocalCount": 0,
+        "assets": [],
+        "warnings": []
+      }
+    },
+    {
+      "problemNo": "1815",
+      "title": "# 1815 . 开放定址散列表模拟",
+      "folder": "1815_#_1815_._开放定址散列表模拟",
+      "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1815.html",
+      "limits": {
+        "source": "problem_statement",
+        "time": "1000 ms",
+        "memory": "256MiB"
+      },
+      "language": "cpp17",
+      "archive": {
+        "status": "RAW_CAPTURED",
+        "submissionNo": "1525246",
+        "capturedAt": "2026-12-13T16:20:05Z",
+        "sourceSha256": "03425f0625aad734b085c0735758972ddd4f7e79fb96ff8778ecb58c74fc737b",
+        "recordedSha256": "03425f0625aad734b085c0735758972ddd4f7e79fb96ff8778ecb58c74fc737b",
+        "sourceHashMatchesMetadata": true,
+        "metadata": "代码库/1815_#_1815_._开放定址散列表模拟/1815_元数据.json",
+        "completeCode": "代码库/1815_#_1815_._开放定址散列表模拟/1815_提交_1525246_cpp17_完整代码.cpp",
+        "directlySubmittableCode": "代码库/1815_#_1815_._开放定址散列表模拟/1815_提交_1525246_cpp17_可提交代码.cpp",
+        "acceptedRun": {
+          "source": "submission_detail",
+          "status": "Accepted",
+          "score": "100",
+          "language": "cpp17",
+          "time": "未记录",
+          "memory": "未记录"
+        },
+        "blockHandling": {
+          "status": "endpoint_returned_one_code_field",
+          "completeCodeFile": "1815_提交_1525246_cpp17_完整代码.cpp",
+          "directlySubmittableFile": "1815_提交_1525246_cpp17_可提交代码.cpp",
+          "blocks": [],
+          "note": "getcode 接口返回一个 code 字段；未猜测多框边界。"
+        }
+      },
+      "public": {
+        "status": "PUBLIC_READY",
+        "publish": true,
+        "statement": "题解/1815_#_1815_._开放定址散列表模拟/1815_题目.md",
+        "cleanCode": "代码库/1815_#_1815_._开放定址散列表模拟/1815_提交_1525246_cpp17_完整代码.cpp",
+        "directlySubmittableCode": "代码库/1815_#_1815_._开放定址散列表模拟/1815_提交_1525246_cpp17_可提交代码.cpp",
+        "onlineVerification": "ONLINE_ACCEPTED",
+        "onlineVerificationNote": "",
+        "verifiedAt": "2026-12-13T16:25:28Z",
+        "verifiedSubmissionNo": "1555481",
+        "codeSha256": "03425f0625aad734b085c0735758972ddd4f7e79fb96ff8778ecb58c74fc737b"
+      },
+      "statement": {
+        "status": "CONVERTED_FROM_HTML_SNAPSHOT",
+        "formulaCount": 0,
+        "imageCount": 0,
+        "imageUrls": [],
+        "imageAssets": [],
+        "imageLocalCount": 0,
+        "assets": [],
+        "warnings": []
+      }
+    },
+    {
+      "problemNo": "1872",
+      "title": "# 1872 . 锦标赛树排序",
+      "folder": "1872_#_1872_._锦标赛树排序",
+      "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1872.html",
+      "limits": {
+        "source": "problem_statement",
+        "time": "1000 ms",
+        "memory": "256MiB"
+      },
+      "language": "cpp17",
+      "archive": {
+        "status": "RAW_CAPTURED",
+        "submissionNo": "1555452",
+        "capturedAt": "2026-12-13T16:20:05Z",
+        "sourceSha256": "f5704d76e810209eb880ae7038211ce2bf958ae06ea2bc7afe2bbdeebea0026b",
+        "recordedSha256": "f5704d76e810209eb880ae7038211ce2bf958ae06ea2bc7afe2bbdeebea0026b",
+        "sourceHashMatchesMetadata": true,
+        "metadata": "代码库/1872_#_1872_._锦标赛树排序/1872_元数据.json",
+        "completeCode": "代码库/1872_#_1872_._锦标赛树排序/1872_提交_1555452_cpp17_完整代码.cpp",
+        "directlySubmittableCode": "代码库/1872_#_1872_._锦标赛树排序/1872_提交_1555452_cpp17_可提交代码.cpp",
+        "acceptedRun": {
+          "source": "submission_detail",
+          "status": "Accepted",
+          "score": "100",
+          "language": "cpp17",
+          "time": "未记录",
+          "memory": "未记录"
+        },
+        "blockHandling": {
+          "status": "endpoint_returned_one_code_field",
+          "completeCodeFile": "1872_提交_1555452_cpp17_完整代码.cpp",
+          "directlySubmittableFile": "1872_提交_1555452_cpp17_可提交代码.cpp",
+          "blocks": [],
+          "note": "getcode 接口返回一个 code 字段；未猜测多框边界。"
+        }
+      },
+      "public": {
+        "status": "PUBLIC_READY",
+        "publish": true,
+        "statement": "题解/1872_#_1872_._锦标赛树排序/1872_题目.md",
+        "cleanCode": "代码库/1872_#_1872_._锦标赛树排序/1872_提交_1555452_cpp17_完整代码.cpp",
+        "directlySubmittableCode": "代码库/1872_#_1872_._锦标赛树排序/1872_提交_1555452_cpp17_可提交代码.cpp",
+        "onlineVerification": "ONLINE_ACCEPTED",
+        "onlineVerificationNote": "",
+        "verifiedAt": "2026-12-13T16:25:44Z",
+        "verifiedSubmissionNo": "1555483",
+        "codeSha256": "f5704d76e810209eb880ae7038211ce2bf958ae06ea2bc7afe2bbdeebea0026b"
       },
       "statement": {
         "status": "CONVERTED_FROM_HTML_SNAPSHOT",

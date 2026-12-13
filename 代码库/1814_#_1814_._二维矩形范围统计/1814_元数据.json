@@ -1,0 +1,64 @@
+{
+  "problem": {
+    "submissionNo": "1525245",
+    "problemNo": "1814",
+    "title": "# 1814 . 二维矩形范围统计",
+    "status": "Accepted",
+    "score": "100",
+    "language": "cpp17",
+    "submitter": "本人(已脱敏)",
+    "submissionUrl": "http://yoj.ruc.edu.cn/index.php/index/submissions/detail/subno/1525245.html",
+    "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1814.html"
+  },
+  "submission": {
+    "submissionNo": "1525245",
+    "problemNo": "1814",
+    "title": "# 1814 . 二维矩形范围统计",
+    "status": "Accepted",
+    "score": "100",
+    "language": "cpp17",
+    "submitter": "本人(已脱敏)",
+    "submissionUrl": "http://yoj.ruc.edu.cn/index.php/index/submissions/detail/subno/1525245.html",
+    "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1814.html"
+  },
+  "source": {
+    "captureVersion": 2,
+    "capturedAt": "2026-12-13T16:20:05Z",
+    "site": "http://yoj.ruc.edu.cn",
+    "codeEndpoint": "/index.php/index/submissions/getcode.html",
+    "endpointResponse": {
+      "status": 1,
+      "tkhide": 0
+    }
+  },
+  "files": {
+    "problem": "1814_题目原文.html",
+    "submission": "1814_提交_1525245_详情.html",
+    "completeCode": "1814_提交_1525245_cpp17_完整代码.cpp",
+    "directlySubmittableCode": "1814_提交_1525245_cpp17_可提交代码.cpp",
+    "metadata": "1814_元数据.json"
+  },
+  "code": {
+    "language": "cpp17",
+    "extension": ".cpp",
+    "bytesUtf8": 8397,
+    "sha256": "dbd094225cb1a4cbce066a57f0ddfb62b01e90fcb616d7fd18255094603a1750",
+    "blockHandling": {
+      "status": "endpoint_returned_one_code_field",
+      "completeCodeFile": "1814_提交_1525245_cpp17_完整代码.cpp",
+      "directlySubmittableFile": "1814_提交_1525245_cpp17_可提交代码.cpp",
+      "blocks": [],
+      "note": "getcode 接口返回一个 code 字段；未猜测多框边界。"
+    },
+    "rawArchiveSha256": "dbd094225cb1a4cbce066a57f0ddfb62b01e90fcb616d7fd18255094603a1750",
+    "directlySubmittableSha256": "dbd094225cb1a4cbce066a57f0ddfb62b01e90fcb616d7fd18255094603a1750",
+    "status": "CLEANED_ONLINE_VERIFIED"
+  },
+  "publication": {
+    "status": "PUBLIC_READY",
+    "batchId": "20261213T162545Z",
+    "candidateSha256": "dbd094225cb1a4cbce066a57f0ddfb62b01e90fcb616d7fd18255094603a1750",
+    "submissionNo": 1555480,
+    "verifiedAt": "2026-12-13T16:25:13Z"
+  }
+}

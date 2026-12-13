@@ -1,0 +1,64 @@
+{
+  "problem": {
+    "submissionNo": "1525240",
+    "problemNo": "1811",
+    "title": "# 1811 . 线性时间寻找第 K 小元素",
+    "status": "Accepted",
+    "score": "100",
+    "language": "cpp17",
+    "submitter": "本人(已脱敏)",
+    "submissionUrl": "http://yoj.ruc.edu.cn/index.php/index/submissions/detail/subno/1525240.html",
+    "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1811.html"
+  },
+  "submission": {
+    "submissionNo": "1525240",
+    "problemNo": "1811",
+    "title": "# 1811 . 线性时间寻找第 K 小元素",
+    "status": "Accepted",
+    "score": "100",
+    "language": "cpp17",
+    "submitter": "本人(已脱敏)",
+    "submissionUrl": "http://yoj.ruc.edu.cn/index.php/index/submissions/detail/subno/1525240.html",
+    "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1811.html"
+  },
+  "source": {
+    "captureVersion": 2,
+    "capturedAt": "2026-12-13T16:20:05Z",
+    "site": "http://yoj.ruc.edu.cn",
+    "codeEndpoint": "/index.php/index/submissions/getcode.html",
+    "endpointResponse": {
+      "status": 1,
+      "tkhide": 0
+    }
+  },
+  "files": {
+    "problem": "1811_题目原文.html",
+    "submission": "1811_提交_1525240_详情.html",
+    "completeCode": "1811_提交_1525240_cpp17_完整代码.cpp",
+    "directlySubmittableCode": "1811_提交_1525240_cpp17_可提交代码.cpp",
+    "metadata": "1811_元数据.json"
+  },
+  "code": {
+    "language": "cpp17",
+    "extension": ".cpp",
+    "bytesUtf8": 1165,
+    "sha256": "4a0c9ed75855a09a396eead02ec4d2fd5c5c5e080f4c0d6a1b7f5de27001abde",
+    "blockHandling": {
+      "status": "endpoint_returned_one_code_field",
+      "completeCodeFile": "1811_提交_1525240_cpp17_完整代码.cpp",
+      "directlySubmittableFile": "1811_提交_1525240_cpp17_可提交代码.cpp",
+      "blocks": [],
+      "note": "getcode 接口返回一个 code 字段；未猜测多框边界。"
+    },
+    "rawArchiveSha256": "4a0c9ed75855a09a396eead02ec4d2fd5c5c5e080f4c0d6a1b7f5de27001abde",
+    "directlySubmittableSha256": "4a0c9ed75855a09a396eead02ec4d2fd5c5c5e080f4c0d6a1b7f5de27001abde",
+    "status": "CLEANED_ONLINE_VERIFIED"
+  },
+  "publication": {
+    "status": "PUBLIC_READY",
+    "batchId": "20261213T162545Z",
+    "candidateSha256": "4a0c9ed75855a09a396eead02ec4d2fd5c5c5e080f4c0d6a1b7f5de27001abde",
+    "submissionNo": 1555477,
+    "verifiedAt": "2026-12-13T16:24:25Z"
+  }
+}
