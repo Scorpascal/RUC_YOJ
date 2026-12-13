@@ -186,6 +186,7 @@ class SchedulerRefreshTests(unittest.TestCase):
                 patch.object(yoj_scheduler, "STATE_DIR", state),
                 patch.object(yoj_scheduler, "PENDING_REMOTE_PATH", state / "pending.json"),
                 patch.object(yoj_scheduler, "verify_remote_workflow", side_effect=[False, True]) as workflow,
+                patch.object(yoj_scheduler, "git_head_sha", return_value="b" * 40),
                 patch.object(yoj_scheduler.subprocess, "run") as git,
                 patch.object(yoj_scheduler, "log"),
             ):

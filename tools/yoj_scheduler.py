@@ -478,6 +478,7 @@ def remote_workflow_state(commit_sha: str) -> tuple[str, str]:
         for run in runs
         if isinstance(run, dict)
         and str(run.get("head_sha") or "") == commit_sha
+        and run.get("head_branch") == "main"
         and str(run.get("path") or "") == PAGES_WORKFLOW_PATH
     ]
     if not matching:
@@ -544,6 +545,34 @@ def push_pending_commit(commit_sha: str) -> bool:
     return pushed.returncode == 0
 
 
+def deployed_main_descendant(commit_sha: str) -> bool:
+    """Confirm that remote main has deployed a commit containing the checkpoint."""
+    try:
+        head = git_head_sha()
+        if head == commit_sha:
+            return False
+
+        def git(*args: str) -> subprocess.CompletedProcess[str]:
+            return subprocess.run(["git", *args], cwd=ROOT, capture_output=True,
+                                  text=True, timeout=20, check=False)
+
+        branch = git("branch", "--show-current")
+        if branch.returncode or branch.stdout.strip() != "main":
+            return False
+        if git("merge-base", "--is-ancestor", commit_sha, head).returncode:
+            return False
+        state, detail = remote_workflow_state(head)
+        if state != "SUCCESS":
+            return False
+        remote = git("ls-remote", "--exit-code", "origin", "refs/heads/main")
+        if remote.returncode or remote.stdout.strip() != f"{head}\trefs/heads/main":
+            return False
+    except (OSError, subprocess.SubprocessError):
+        return False
+    log(f"GitHub Pages 已部署包含待确认版本的新版 main：{commit_sha[:12]} -> {head[:12]} {detail}")
+    return True
+
+
 def verify_pending_remote(allow_push: bool = False) -> bool:
     pending = load_pending_remote()
     if not pending:
@@ -565,7 +594,7 @@ def verify_pending_remote(allow_push: bool = False) -> bool:
     elif state not in {"pending", "failed-or-pending", "deployment-pending"}:
         log("调度暂停：远端同步检查点状态不受信")
         return False
-    if verify_remote_workflow(commit_sha):
+    if verify_remote_workflow(commit_sha) or deployed_main_descendant(commit_sha):
         clear_pending_remote()
         return True
     save_pending_remote(commit_sha, state="deployment-pending")

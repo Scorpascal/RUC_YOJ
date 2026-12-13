@@ -75,10 +75,41 @@ class RemoteQueryTests(unittest.TestCase):
                                          ('a'*40,'wrong.yml','success','MISSING'),
                                          ('a'*40,scheduler.PAGES_WORKFLOW_PATH,'failure','FAILURE'),
                                          ('a'*40,scheduler.PAGES_WORKFLOW_PATH,'success','SUCCESS')]:
-            payload={'workflow_runs':[{'id':1,'head_sha':sha,'path':path,'status':'completed','conclusion':result,'html_url':'https://example.invalid/run'}]}
+            payload={'workflow_runs':[{'id':1,'head_sha':sha,'head_branch':'main','path':path,'status':'completed','conclusion':result,'html_url':'https://example.invalid/run'}]}
             with self.subTest(expected=expected), patch.object(scheduler,'github_repository',return_value=('Scorpascal','RUC_YOJ')), \
                  patch.object(scheduler,'github_api_json',return_value=(payload,None)):
                 self.assertEqual(scheduler.remote_workflow_state('a'*40)[0],expected)
+
+    def test_stale_checkpoint_can_use_only_a_deployed_remote_main_descendant(self):
+        old, head = 'a' * 40, 'b' * 40
+        for branch, ancestor, remote, state, expected in (
+            ('main', True, head, 'SUCCESS', True),
+            ('main', True, head, 'FAILURE', False),
+            ('main', True, head, 'RUNNING', False),
+            ('main', True, old, 'SUCCESS', False),
+            ('main', False, head, 'SUCCESS', False),
+            ('feature', True, head, 'SUCCESS', False),
+        ):
+            def git(command, **kwargs):
+                if command[1] == 'branch':
+                    return SimpleNamespace(returncode=0, stdout=branch + '\n')
+                if command[1] == 'merge-base':
+                    self.assertEqual(command[3:], [old, head])
+                    return SimpleNamespace(returncode=0 if ancestor else 1)
+                if command[1] == 'ls-remote':
+                    return SimpleNamespace(returncode=0, stdout=f'{remote}\trefs/heads/main\n')
+                self.fail(f'Unexpected Git command: {command}')
+
+            with self.subTest(branch=branch, ancestor=ancestor, remote=remote, state=state), \
+                 patch.object(scheduler, 'load_pending_remote', return_value={'commit': old, 'state': 'deployment-pending'}), \
+                 patch.object(scheduler, 'git_head_sha', return_value=head), \
+                 patch.object(scheduler, 'verify_remote_workflow', return_value=False), \
+                 patch.object(scheduler, 'remote_workflow_state', return_value=(state, 'Pages fixture')), \
+                 patch.object(scheduler.subprocess, 'run', side_effect=git), \
+                 patch.object(scheduler, 'clear_pending_remote') as clear, \
+                 patch.object(scheduler, 'save_pending_remote'), patch.object(scheduler, 'log'):
+                self.assertEqual(scheduler.verify_pending_remote(), expected)
+                self.assertEqual(clear.call_count, int(expected))
 
 
 if __name__=='__main__':

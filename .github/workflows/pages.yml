@@ -40,6 +40,7 @@ on:
   workflow_dispatch:
 
 permissions:
+  actions: read
   contents: read
   pages: write
   id-token: write
@@ -74,10 +75,30 @@ jobs:
           python3 -m pip install lxml==6.1.1
           python3 -B -m unittest discover -s tests -q
       - name: Upload Pages artifact
+        id: upload
         uses: actions/upload-pages-artifact@v5
         with:
           name: ${{ env.PAGES_ARTIFACT }}
           path: docs
+      - name: Wait for uploaded Pages artifact to become visible
+        timeout-minutes: 3
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PAGES_ARTIFACT_ID: ${{ steps.upload.outputs.artifact_id }}
+        run: |
+          set -euo pipefail
+          [[ "$PAGES_ARTIFACT_ID" =~ ^[0-9]+$ ]]
+          for attempt in {1..12}; do
+            if timeout 8s gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=$PAGES_ARTIFACT" \
+              | jq -e --arg id "$PAGES_ARTIFACT_ID" --arg name "$PAGES_ARTIFACT" \
+                '.artifacts | length == 1 and (.[0] | (.id | tostring) == $id and .name == $name and .expired == false)' >/dev/null; then
+              echo "Pages artifact $PAGES_ARTIFACT ($PAGES_ARTIFACT_ID) is visible."
+              exit 0
+            fi
+            if [[ "$attempt" -lt 12 ]]; then sleep 5; fi
+          done
+          echo "::error::The uploaded Pages artifact is still unavailable. Re-run this workflow to upload it again."
+          exit 1
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
