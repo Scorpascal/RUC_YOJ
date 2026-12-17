@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "capturedAt": "2026-12-13T16:13:12Z",
+  "capturedAt": "2026-12-17T14:31:07Z",
   "source": "http://yoj.ruc.edu.cn/index.php/index/problem/index.html",
-  "publicCount": 479,
+  "publicCount": 484,
   "pagesFetched": 2,
-  "problemListSha256": "1e21853dde8edd17e60a40fa07675e2612cbd27a98ef6131b79e4a145ab5abe6",
+  "problemListSha256": "927e29585963ef240cc8ea2ed8ea13ab151dc9eef3cbe488795265f966788e3d",
   "records": [
     {
       "problemNo": 1,
@@ -2400,6 +2400,31 @@
       "problemNo": 1872,
       "title": "锦标赛树排序",
       "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1872.html"
+    },
+    {
+      "problemNo": 1873,
+      "title": "哈希表与线性探测",
+      "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1873.html"
+    },
+    {
+      "problemNo": 1874,
+      "title": "哈希表与平方探测",
+      "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1874.html"
+    },
+    {
+      "problemNo": 1875,
+      "title": "哈希表与双平方探测",
+      "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1875.html"
+    },
+    {
+      "problemNo": 1876,
+      "title": "最大缝隙",
+      "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1876.html"
+    },
+    {
+      "problemNo": 1877,
+      "title": "基数排序",
+      "problemUrl": "http://yoj.ruc.edu.cn/index.php/index/problem/detail/pno/1877.html"
     }
   ]
 }

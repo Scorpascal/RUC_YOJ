@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "purpose": "public release manifest; credentials and session data are excluded",
-  "updatedAt": "2026-12-13T16:25:46Z",
+  "updatedAt": "2026-12-17T14:34:43Z",
   "records": [
     {
       "status": "PUBLIC_READY",
@@ -10926,6 +10926,111 @@
         "canonicalByteMatch": true
       },
       "readyAt": "2026-12-13T16:25:46Z"
+    },
+    {
+      "status": "PUBLIC_READY",
+      "problemNo": 1873,
+      "title": "# 1873 . 哈希表与线性探测",
+      "completeCode": "代码库/1873_#_1873_._哈希表与线性探测/1873_提交_1567365_cpp17_完整代码.cpp",
+      "directlySubmittableCode": "代码库/1873_#_1873_._哈希表与线性探测/1873_提交_1567365_cpp17_可提交代码.cpp",
+      "completeCodeSha256": "1dba2611531dceabb35af9c9a1a4309315a58f4e3b9c903dc167b14f9ef1e1e1",
+      "directlySubmittableCodeSha256": "1dba2611531dceabb35af9c9a1a4309315a58f4e3b9c903dc167b14f9ef1e1e1",
+      "statementSha256": "834d2d2eea704382aaea088d483e79e4878d61251406d8dd35611ff4d1248e06",
+      "candidatePath": "staging/cleaned-code/1873_#_1873_._哈希表与线性探测/1873_提交_1567365_cpp17_可提交代码.cpp",
+      "candidateSha256": "1dba2611531dceabb35af9c9a1a4309315a58f4e3b9c903dc167b14f9ef1e1e1",
+      "submissionNo": 1567970,
+      "language": "cpp17",
+      "verifiedAt": "2026-12-17T14:33:31Z",
+      "roundTrip": {
+        "status": "VISIBLE",
+        "exactByteMatch": true,
+        "canonicalByteMatch": true
+      },
+      "readyAt": "2026-12-17T14:34:43Z"
+    },
+    {
+      "status": "PUBLIC_READY",
+      "problemNo": 1874,
+      "title": "# 1874 . 哈希表与平方探测",
+      "completeCode": "代码库/1874_#_1874_._哈希表与平方探测/1874_提交_1567366_cpp17_完整代码.cpp",
+      "directlySubmittableCode": "代码库/1874_#_1874_._哈希表与平方探测/1874_提交_1567366_cpp17_可提交代码.cpp",
+      "completeCodeSha256": "2666a35a35feb7335482c1ced213ba44635b848e2567bd32a8e9c05a0fd93cf9",
+      "directlySubmittableCodeSha256": "2666a35a35feb7335482c1ced213ba44635b848e2567bd32a8e9c05a0fd93cf9",
+      "statementSha256": "48ddd2730b65cdf7b59cf01b997d52d511fdff0f8cc029cb81ceac0862c3be76",
+      "candidatePath": "staging/cleaned-code/1874_#_1874_._哈希表与平方探测/1874_提交_1567366_cpp17_可提交代码.cpp",
+      "candidateSha256": "2666a35a35feb7335482c1ced213ba44635b848e2567bd32a8e9c05a0fd93cf9",
+      "submissionNo": 1567971,
+      "language": "cpp17",
+      "verifiedAt": "2026-12-17T14:33:45Z",
+      "roundTrip": {
+        "status": "VISIBLE",
+        "exactByteMatch": true,
+        "canonicalByteMatch": true
+      },
+      "readyAt": "2026-12-17T14:34:43Z"
+    },
+    {
+      "status": "PUBLIC_READY",
+      "problemNo": 1875,
+      "title": "# 1875 . 哈希表与双平方探测",
+      "completeCode": "代码库/1875_#_1875_._哈希表与双平方探测/1875_提交_1567368_cpp17_完整代码.cpp",
+      "directlySubmittableCode": "代码库/1875_#_1875_._哈希表与双平方探测/1875_提交_1567368_cpp17_可提交代码.cpp",
+      "completeCodeSha256": "7b9643121512abc5e7e82bf35b1ba8cc8262db53cdc2aec3c8452d969aa63dc3",
+      "directlySubmittableCodeSha256": "7b9643121512abc5e7e82bf35b1ba8cc8262db53cdc2aec3c8452d969aa63dc3",
+      "statementSha256": "16cb0aad46677befa681136e975880d9722ae5cea641959f9a03dd2a453392f7",
+      "candidatePath": "staging/cleaned-code/1875_#_1875_._哈希表与双平方探测/1875_提交_1567368_cpp17_可提交代码.cpp",
+      "candidateSha256": "7b9643121512abc5e7e82bf35b1ba8cc8262db53cdc2aec3c8452d969aa63dc3",
+      "submissionNo": 1567972,
+      "language": "cpp17",
+      "verifiedAt": "2026-12-17T14:34:00Z",
+      "roundTrip": {
+        "status": "VISIBLE",
+        "exactByteMatch": true,
+        "canonicalByteMatch": true
+      },
+      "readyAt": "2026-12-17T14:34:43Z"
+    },
+    {
+      "status": "PUBLIC_READY",
+      "problemNo": 1876,
+      "title": "# 1876 . 最大缝隙",
+      "completeCode": "代码库/1876_#_1876_._最大缝隙/1876_提交_1567369_cpp17_完整代码.cpp",
+      "directlySubmittableCode": "代码库/1876_#_1876_._最大缝隙/1876_提交_1567369_cpp17_可提交代码.cpp",
+      "completeCodeSha256": "ae7c93b59ff3b041a158a0b9d30c30c561c1cdef82ff8519beb8703e1aefb87c",
+      "directlySubmittableCodeSha256": "ae7c93b59ff3b041a158a0b9d30c30c561c1cdef82ff8519beb8703e1aefb87c",
+      "statementSha256": "960e83c0e6e62ade9819067238febe4d62e687e39db5bf8e213c35a0410fa6c5",
+      "candidatePath": "staging/cleaned-code/1876_#_1876_._最大缝隙/1876_提交_1567369_cpp17_可提交代码.cpp",
+      "candidateSha256": "ae7c93b59ff3b041a158a0b9d30c30c561c1cdef82ff8519beb8703e1aefb87c",
+      "submissionNo": 1567973,
+      "language": "cpp17",
+      "verifiedAt": "2026-12-17T14:34:16Z",
+      "roundTrip": {
+        "status": "VISIBLE",
+        "exactByteMatch": true,
+        "canonicalByteMatch": true
+      },
+      "readyAt": "2026-12-17T14:34:43Z"
+    },
+    {
+      "status": "PUBLIC_READY",
+      "problemNo": 1877,
+      "title": "# 1877 . 基数排序",
+      "completeCode": "代码库/1877_#_1877_._基数排序/1877_提交_1567370_cpp17_完整代码.cpp",
+      "directlySubmittableCode": "代码库/1877_#_1877_._基数排序/1877_提交_1567370_cpp17_可提交代码.cpp",
+      "completeCodeSha256": "bd531a17b850350d354449f65a334a7a87ac2808fb40ce05e4e7eaab48061f1d",
+      "directlySubmittableCodeSha256": "bd531a17b850350d354449f65a334a7a87ac2808fb40ce05e4e7eaab48061f1d",
+      "statementSha256": "294908000ad0a34aed580e698361326434142be7233ee6a23a068affd4a94098",
+      "candidatePath": "staging/cleaned-code/1877_#_1877_._基数排序/1877_提交_1567370_cpp17_可提交代码.cpp",
+      "candidateSha256": "bd531a17b850350d354449f65a334a7a87ac2808fb40ce05e4e7eaab48061f1d",
+      "submissionNo": 1567974,
+      "language": "cpp17",
+      "verifiedAt": "2026-12-17T14:34:32Z",
+      "roundTrip": {
+        "status": "VISIBLE",
+        "exactByteMatch": true,
+        "canonicalByteMatch": true
+      },
+      "readyAt": "2026-12-17T14:34:43Z"
     }
   ]
 }

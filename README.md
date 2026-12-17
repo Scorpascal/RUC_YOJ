@@ -16,14 +16,14 @@
 
 | 维度 | 状态 | 题数 | 占全部题目 | 处理提示 |
 | --- | --- | ---: | ---: | --- |
-| 发布阶段 | `PUBLIC_READY` | `520` | 97.20% | 清洗、本地门禁、在线 Accepted 与源码回收均完成 |
+| 发布阶段 | `PUBLIC_READY` | `525` | 97.22% | 清洗、本地门禁、在线 Accepted 与源码回收均完成 |
 | 发布阶段 | `TOPIC_CAPTURED` | `5` | 0.93% | 已从 YOJ 可访问题库归档题面，但尚无本人 Accepted 源码；不生成伪代码 |
-| 发布阶段 | `RAW_CAPTURED` | `10` | 1.87% | 已归档，待清洗、复核或发布 |
-| 在线复验 | `ONLINE_ACCEPTED` | `520` | 97.20% | 在线提交为 Accepted；若仍是 RAW_CAPTURED，还需完成清洗发布 |
+| 发布阶段 | `RAW_CAPTURED` | `10` | 1.85% | 已归档，待清洗、复核或发布 |
+| 在线复验 | `ONLINE_ACCEPTED` | `525` | 97.22% | 在线提交为 Accepted；若仍是 RAW_CAPTURED，还需完成清洗发布 |
 | 在线复验 | `NO_LOCAL_AC` | `5` | 0.93% | 题面已归档，但尚无本人 Accepted 源码；不执行代码复验 |
-| 在线复验 | `ONLINE_SKIPPED_PROBLEM_CONTEXT_ACCESS_DENIED` | `10` | 1.87% | 原站明确拒绝该题目入口访问；保留旧归档，不提升发布状态 |
-| YOJ 可见性 | `YOJ_PUBLIC` | `479` | 89.53% | 本轮 YOJ 公开索引仍可见；不等于 Accepted 或 PUBLIC_READY |
-| YOJ 可见性 | `NOT_IN_CURRENT_PUBLIC_INDEX` | `56` | 10.47% | 本轮未登录的 YOJ 公开列表未列出；登录态列表可能不同，本站本地归档仍可查看，不等于题面或历史代码失效 |
+| 在线复验 | `ONLINE_SKIPPED_PROBLEM_CONTEXT_ACCESS_DENIED` | `10` | 1.85% | 原站明确拒绝该题目入口访问；保留旧归档，不提升发布状态 |
+| YOJ 可见性 | `YOJ_PUBLIC` | `484` | 89.63% | 本轮 YOJ 公开索引仍可见；不等于 Accepted 或 PUBLIC_READY |
+| YOJ 可见性 | `NOT_IN_CURRENT_PUBLIC_INDEX` | `56` | 10.37% | 本轮未登录的 YOJ 公开列表未列出；登录态列表可能不同，本站本地归档仍可查看，不等于题面或历史代码失效 |
 
 > 当前重点：待清洗/发布 `15` 道；在线复验非 Accepted 或跳过 `15` 道；其中在线已 Accepted 但仍待清洗发布 `0` 道。
 
@@ -43,16 +43,16 @@
 
 ## 当前状态
 
-- 原始归档时间：`2026-12-13T16:20:05Z`
-- 已生成题面：`535` 道
-- YOJ 公开列表快照：`479` 道，最近发生变化时间 `2026-12-13T16:13:12Z`；每日任务仍会复核未变化的列表，该可见性证据不替代 Accepted 或 `PUBLIC_READY`
-- YOJ 可见性投影：当前公开 `479` 道；未登录公开列表未列出 `56` 道（登录态列表可能不同）；下线只更新可见性，不降级冻结的 `PUBLIC_READY` 内容
-- 状态统计：发布阶段 `{'PUBLIC_READY': 520, 'RAW_CAPTURED': 10, 'TOPIC_CAPTURED': 5}`；在线复验 `{'NO_LOCAL_AC': 5, 'ONLINE_ACCEPTED': 520, 'ONLINE_SKIPPED_PROBLEM_CONTEXT_ACCESS_DENIED': 10}`（详细表见上方）
-- 原始代码同步：完整代码 `530/535`，可提交代码 `530/535`；原始归档不等于公开发布版本
-- 公开清洗版本：`520/535` 道通过本地门禁、YOJ Accepted 与源码回收核验
-- 在线复验：已提交 `520/535`，其中 `Accepted` `520`、明确非通过 `0`；当前状态仍标记为在线跳过 `10` 道（按 `data/problems.json` 统计，历史跳过记录不重复计数）
-- 在线源码回收：`Accepted` 中已回收并比对 `520/520`；编号、状态、跳过原因和源码回收证据保存在被忽略的 `staging/online-verification.json`
-- YOJ 快捷提交入口：严格 `PUBLIC_READY` `520` 道；另有当前公开历史 Accepted 归档 `0` 道提供带警告的人工尝试入口；当前公开且仓库有代码 `474` 道，不改变发布状态
+- 原始归档时间：`2026-12-17T14:31:08Z`
+- 已生成题面：`540` 道
+- YOJ 公开列表快照：`484` 道，最近发生变化时间 `2026-12-17T14:31:07Z`；每日任务仍会复核未变化的列表，该可见性证据不替代 Accepted 或 `PUBLIC_READY`
+- YOJ 可见性投影：当前公开 `484` 道；未登录公开列表未列出 `56` 道（登录态列表可能不同）；下线只更新可见性，不降级冻结的 `PUBLIC_READY` 内容
+- 状态统计：发布阶段 `{'PUBLIC_READY': 525, 'RAW_CAPTURED': 10, 'TOPIC_CAPTURED': 5}`；在线复验 `{'NO_LOCAL_AC': 5, 'ONLINE_ACCEPTED': 525, 'ONLINE_SKIPPED_PROBLEM_CONTEXT_ACCESS_DENIED': 10}`（详细表见上方）
+- 原始代码同步：完整代码 `535/540`，可提交代码 `535/540`；原始归档不等于公开发布版本
+- 公开清洗版本：`525/540` 道通过本地门禁、YOJ Accepted 与源码回收核验
+- 在线复验：已提交 `525/540`，其中 `Accepted` `525`、明确非通过 `0`；当前状态仍标记为在线跳过 `10` 道（按 `data/problems.json` 统计，历史跳过记录不重复计数）
+- 在线源码回收：`Accepted` 中已回收并比对 `525/525`；编号、状态、跳过原因和源码回收证据保存在被忽略的 `staging/online-verification.json`
+- YOJ 快捷提交入口：严格 `PUBLIC_READY` `525` 道；另有当前公开历史 Accepted 归档 `0` 道提供带警告的人工尝试入口；当前公开且仓库有代码 `479` 道，不改变发布状态
 - 题面中的时间/内存是题目页限制；每条归档记录的 `archive.acceptedRun` 单独保存某次 AC 的实测耗时/内存，二者不混用
 - 自动调度：每天北京时间 22:30–23:30 执行主流程；23:30–23:55 为维护前弹性缓冲，不启动新一轮。优先登录本人账号，扫描登录题库及账号页面实际提供的课程、课程作业和考试入口（含分页），不枚举考试编号、不自动报名。题目来源的 `eno` 上下文贯穿题面抓取、在线复核和快捷链接；账号完整入口快照及覆盖统计仅保存在被忽略的 `.yoj-sync/`，公开文件只保留题目必要的来源地址，不公开成员或个人信息。复查账号可见且未完成发布的题目是否有本人新 Accepted；已 `PUBLIC_READY` 的源码不自动替换。登录不可用时降级核对匿名公开列表、抓取公开新题面；降级或入口扫描不完整不推进 README 的最近完整检查日期。匿名公开快照继续独立记录原站公开可见性。发布仍须通过脱敏、本地门禁、在线 Accepted 与源码回收核验，凭据不进入 GitHub。
 - 逐题访问边界：历史考试中列出的旧题不一定仍可读；若其所有已发现入口均明确拒绝访问，逐题记录阻塞并保留原归档，不阻断其他题目，也不提升被阻塞题的发布状态。新题访问失败、网络异常或题面结构不完整仍停止本轮，不能以旧快照或空结果冒充成功。
@@ -611,6 +611,11 @@
 | 1814 | # 1814 . 二维矩形范围统计 | [查看题面](%E9%A2%98%E8%A7%A3/1814_%23_1814_._%E4%BA%8C%E7%BB%B4%E7%9F%A9%E5%BD%A2%E8%8C%83%E5%9B%B4%E7%BB%9F%E8%AE%A1/1814_%E9%A2%98%E7%9B%AE.md) | [已发布（清洗并核验；在线 `Accepted` #1555480）](%E4%BB%A3%E7%A0%81%E5%BA%93/1814_%23_1814_._%E4%BA%8C%E7%BB%B4%E7%9F%A9%E5%BD%A2%E8%8C%83%E5%9B%B4%E7%BB%9F%E8%AE%A1/1814_%E6%8F%90%E4%BA%A4_1525245_cpp17_%E5%AE%8C%E6%95%B4%E4%BB%A3%E7%A0%81.cpp) | [已发布（可提交形态已核验；在线 `Accepted` #1555480）](%E4%BB%A3%E7%A0%81%E5%BA%93/1814_%23_1814_._%E4%BA%8C%E7%BB%B4%E7%9F%A9%E5%BD%A2%E8%8C%83%E5%9B%B4%E7%BB%9F%E8%AE%A1/1814_%E6%8F%90%E4%BA%A4_1525245_cpp17_%E5%8F%AF%E6%8F%90%E4%BA%A4%E4%BB%A3%E7%A0%81.cpp) | `cpp17` | [复制并提交](https://scorpascal.github.io/RUC_YOJ/yoj-quick-submit.html?pno=1814) | `PUBLIC_READY; ONLINE_ACCEPTED` |
 | 1815 | # 1815 . 开放定址散列表模拟 | [查看题面](%E9%A2%98%E8%A7%A3/1815_%23_1815_._%E5%BC%80%E6%94%BE%E5%AE%9A%E5%9D%80%E6%95%A3%E5%88%97%E8%A1%A8%E6%A8%A1%E6%8B%9F/1815_%E9%A2%98%E7%9B%AE.md) | [已发布（清洗并核验；在线 `Accepted` #1555481）](%E4%BB%A3%E7%A0%81%E5%BA%93/1815_%23_1815_._%E5%BC%80%E6%94%BE%E5%AE%9A%E5%9D%80%E6%95%A3%E5%88%97%E8%A1%A8%E6%A8%A1%E6%8B%9F/1815_%E6%8F%90%E4%BA%A4_1525246_cpp17_%E5%AE%8C%E6%95%B4%E4%BB%A3%E7%A0%81.cpp) | [已发布（可提交形态已核验；在线 `Accepted` #1555481）](%E4%BB%A3%E7%A0%81%E5%BA%93/1815_%23_1815_._%E5%BC%80%E6%94%BE%E5%AE%9A%E5%9D%80%E6%95%A3%E5%88%97%E8%A1%A8%E6%A8%A1%E6%8B%9F/1815_%E6%8F%90%E4%BA%A4_1525246_cpp17_%E5%8F%AF%E6%8F%90%E4%BA%A4%E4%BB%A3%E7%A0%81.cpp) | `cpp17` | [复制并提交](https://scorpascal.github.io/RUC_YOJ/yoj-quick-submit.html?pno=1815) | `PUBLIC_READY; ONLINE_ACCEPTED` |
 | 1872 | # 1872 . 锦标赛树排序 | [查看题面](%E9%A2%98%E8%A7%A3/1872_%23_1872_._%E9%94%A6%E6%A0%87%E8%B5%9B%E6%A0%91%E6%8E%92%E5%BA%8F/1872_%E9%A2%98%E7%9B%AE.md) | [已发布（清洗并核验；在线 `Accepted` #1555483）](%E4%BB%A3%E7%A0%81%E5%BA%93/1872_%23_1872_._%E9%94%A6%E6%A0%87%E8%B5%9B%E6%A0%91%E6%8E%92%E5%BA%8F/1872_%E6%8F%90%E4%BA%A4_1555452_cpp17_%E5%AE%8C%E6%95%B4%E4%BB%A3%E7%A0%81.cpp) | [已发布（可提交形态已核验；在线 `Accepted` #1555483）](%E4%BB%A3%E7%A0%81%E5%BA%93/1872_%23_1872_._%E9%94%A6%E6%A0%87%E8%B5%9B%E6%A0%91%E6%8E%92%E5%BA%8F/1872_%E6%8F%90%E4%BA%A4_1555452_cpp17_%E5%8F%AF%E6%8F%90%E4%BA%A4%E4%BB%A3%E7%A0%81.cpp) | `cpp17` | [复制并提交](https://scorpascal.github.io/RUC_YOJ/yoj-quick-submit.html?pno=1872) | `PUBLIC_READY; ONLINE_ACCEPTED` |
+| 1873 | # 1873 . 哈希表与线性探测 | [查看题面](%E9%A2%98%E8%A7%A3/1873_%23_1873_._%E5%93%88%E5%B8%8C%E8%A1%A8%E4%B8%8E%E7%BA%BF%E6%80%A7%E6%8E%A2%E6%B5%8B/1873_%E9%A2%98%E7%9B%AE.md) | [已发布（清洗并核验；在线 `Accepted` #1567970）](%E4%BB%A3%E7%A0%81%E5%BA%93/1873_%23_1873_._%E5%93%88%E5%B8%8C%E8%A1%A8%E4%B8%8E%E7%BA%BF%E6%80%A7%E6%8E%A2%E6%B5%8B/1873_%E6%8F%90%E4%BA%A4_1567365_cpp17_%E5%AE%8C%E6%95%B4%E4%BB%A3%E7%A0%81.cpp) | [已发布（可提交形态已核验；在线 `Accepted` #1567970）](%E4%BB%A3%E7%A0%81%E5%BA%93/1873_%23_1873_._%E5%93%88%E5%B8%8C%E8%A1%A8%E4%B8%8E%E7%BA%BF%E6%80%A7%E6%8E%A2%E6%B5%8B/1873_%E6%8F%90%E4%BA%A4_1567365_cpp17_%E5%8F%AF%E6%8F%90%E4%BA%A4%E4%BB%A3%E7%A0%81.cpp) | `cpp17` | [复制并提交](https://scorpascal.github.io/RUC_YOJ/yoj-quick-submit.html?pno=1873) | `PUBLIC_READY; ONLINE_ACCEPTED` |
+| 1874 | # 1874 . 哈希表与平方探测 | [查看题面](%E9%A2%98%E8%A7%A3/1874_%23_1874_._%E5%93%88%E5%B8%8C%E8%A1%A8%E4%B8%8E%E5%B9%B3%E6%96%B9%E6%8E%A2%E6%B5%8B/1874_%E9%A2%98%E7%9B%AE.md) | [已发布（清洗并核验；在线 `Accepted` #1567971）](%E4%BB%A3%E7%A0%81%E5%BA%93/1874_%23_1874_._%E5%93%88%E5%B8%8C%E8%A1%A8%E4%B8%8E%E5%B9%B3%E6%96%B9%E6%8E%A2%E6%B5%8B/1874_%E6%8F%90%E4%BA%A4_1567366_cpp17_%E5%AE%8C%E6%95%B4%E4%BB%A3%E7%A0%81.cpp) | [已发布（可提交形态已核验；在线 `Accepted` #1567971）](%E4%BB%A3%E7%A0%81%E5%BA%93/1874_%23_1874_._%E5%93%88%E5%B8%8C%E8%A1%A8%E4%B8%8E%E5%B9%B3%E6%96%B9%E6%8E%A2%E6%B5%8B/1874_%E6%8F%90%E4%BA%A4_1567366_cpp17_%E5%8F%AF%E6%8F%90%E4%BA%A4%E4%BB%A3%E7%A0%81.cpp) | `cpp17` | [复制并提交](https://scorpascal.github.io/RUC_YOJ/yoj-quick-submit.html?pno=1874) | `PUBLIC_READY; ONLINE_ACCEPTED` |
+| 1875 | # 1875 . 哈希表与双平方探测 | [查看题面](%E9%A2%98%E8%A7%A3/1875_%23_1875_._%E5%93%88%E5%B8%8C%E8%A1%A8%E4%B8%8E%E5%8F%8C%E5%B9%B3%E6%96%B9%E6%8E%A2%E6%B5%8B/1875_%E9%A2%98%E7%9B%AE.md) | [已发布（清洗并核验；在线 `Accepted` #1567972）](%E4%BB%A3%E7%A0%81%E5%BA%93/1875_%23_1875_._%E5%93%88%E5%B8%8C%E8%A1%A8%E4%B8%8E%E5%8F%8C%E5%B9%B3%E6%96%B9%E6%8E%A2%E6%B5%8B/1875_%E6%8F%90%E4%BA%A4_1567368_cpp17_%E5%AE%8C%E6%95%B4%E4%BB%A3%E7%A0%81.cpp) | [已发布（可提交形态已核验；在线 `Accepted` #1567972）](%E4%BB%A3%E7%A0%81%E5%BA%93/1875_%23_1875_._%E5%93%88%E5%B8%8C%E8%A1%A8%E4%B8%8E%E5%8F%8C%E5%B9%B3%E6%96%B9%E6%8E%A2%E6%B5%8B/1875_%E6%8F%90%E4%BA%A4_1567368_cpp17_%E5%8F%AF%E6%8F%90%E4%BA%A4%E4%BB%A3%E7%A0%81.cpp) | `cpp17` | [复制并提交](https://scorpascal.github.io/RUC_YOJ/yoj-quick-submit.html?pno=1875) | `PUBLIC_READY; ONLINE_ACCEPTED` |
+| 1876 | # 1876 . 最大缝隙 | [查看题面](%E9%A2%98%E8%A7%A3/1876_%23_1876_._%E6%9C%80%E5%A4%A7%E7%BC%9D%E9%9A%99/1876_%E9%A2%98%E7%9B%AE.md) | [已发布（清洗并核验；在线 `Accepted` #1567973）](%E4%BB%A3%E7%A0%81%E5%BA%93/1876_%23_1876_._%E6%9C%80%E5%A4%A7%E7%BC%9D%E9%9A%99/1876_%E6%8F%90%E4%BA%A4_1567369_cpp17_%E5%AE%8C%E6%95%B4%E4%BB%A3%E7%A0%81.cpp) | [已发布（可提交形态已核验；在线 `Accepted` #1567973）](%E4%BB%A3%E7%A0%81%E5%BA%93/1876_%23_1876_._%E6%9C%80%E5%A4%A7%E7%BC%9D%E9%9A%99/1876_%E6%8F%90%E4%BA%A4_1567369_cpp17_%E5%8F%AF%E6%8F%90%E4%BA%A4%E4%BB%A3%E7%A0%81.cpp) | `cpp17` | [复制并提交](https://scorpascal.github.io/RUC_YOJ/yoj-quick-submit.html?pno=1876) | `PUBLIC_READY; ONLINE_ACCEPTED` |
+| 1877 | # 1877 . 基数排序 | [查看题面](%E9%A2%98%E8%A7%A3/1877_%23_1877_._%E5%9F%BA%E6%95%B0%E6%8E%92%E5%BA%8F/1877_%E9%A2%98%E7%9B%AE.md) | [已发布（清洗并核验；在线 `Accepted` #1567974）](%E4%BB%A3%E7%A0%81%E5%BA%93/1877_%23_1877_._%E5%9F%BA%E6%95%B0%E6%8E%92%E5%BA%8F/1877_%E6%8F%90%E4%BA%A4_1567370_cpp17_%E5%AE%8C%E6%95%B4%E4%BB%A3%E7%A0%81.cpp) | [已发布（可提交形态已核验；在线 `Accepted` #1567974）](%E4%BB%A3%E7%A0%81%E5%BA%93/1877_%23_1877_._%E5%9F%BA%E6%95%B0%E6%8E%92%E5%BA%8F/1877_%E6%8F%90%E4%BA%A4_1567370_cpp17_%E5%8F%AF%E6%8F%90%E4%BA%A4%E4%BB%A3%E7%A0%81.cpp) | `cpp17` | [复制并提交](https://scorpascal.github.io/RUC_YOJ/yoj-quick-submit.html?pno=1877) | `PUBLIC_READY; ONLINE_ACCEPTED` |
 
 ## 后续门禁
 
