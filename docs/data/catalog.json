@@ -519,7 +519,7 @@
       "verified": false,
       "publicationStatus": "RAW_CAPTURED",
       "onlineAccepted": false,
-      "onlineVerificationStatus": "ONLINE_SKIPPED_PROBLEM_CONTEXT_ACCESS_DENIED",
+      "onlineVerificationStatus": "ONLINE_SKIPPED_YOJ_AUTH_REQUIRED",
       "onlineVerificationAt": "",
       "onlineVerificationSubmissionNo": "",
       "onlineAvailable": false,

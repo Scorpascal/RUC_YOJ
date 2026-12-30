@@ -21,7 +21,8 @@
 | 发布阶段 | `RAW_CAPTURED` | `10` | 1.85% | 已归档，待清洗、复核或发布 |
 | 在线复验 | `ONLINE_ACCEPTED` | `525` | 97.22% | 在线提交为 Accepted；若仍是 RAW_CAPTURED，还需完成清洗发布 |
 | 在线复验 | `NO_LOCAL_AC` | `5` | 0.93% | 题面已归档，但尚无本人 Accepted 源码；不执行代码复验 |
-| 在线复验 | `ONLINE_SKIPPED_PROBLEM_CONTEXT_ACCESS_DENIED` | `10` | 1.85% | 原站明确拒绝该题目入口访问；保留旧归档，不提升发布状态 |
+| 在线复验 | `ONLINE_SKIPPED_PROBLEM_CONTEXT_ACCESS_DENIED` | `9` | 1.67% | 原站明确拒绝该题目入口访问；保留旧归档，不提升发布状态 |
+| 在线复验 | `ONLINE_SKIPPED_YOJ_AUTH_REQUIRED` | `1` | 0.19% | 待人工检查 |
 | YOJ 可见性 | `YOJ_PUBLIC` | `484` | 89.63% | 本轮 YOJ 公开索引仍可见；不等于 Accepted 或 PUBLIC_READY |
 | YOJ 可见性 | `NOT_IN_CURRENT_PUBLIC_INDEX` | `56` | 10.37% | 本轮未登录的 YOJ 公开列表未列出；登录态列表可能不同，本站本地归档仍可查看，不等于题面或历史代码失效 |
 
@@ -32,7 +33,8 @@
 
 - `TOPIC_CAPTURED`（5 道）：`714, 1137, 1248, 1650, 1684`
 - `RAW_CAPTURED`（10 道）：`112, 263, 268, 437, 505, 506, 668, 878, 898, 899`
-- `ONLINE_SKIPPED_PROBLEM_CONTEXT_ACCESS_DENIED`（10 道）：`112, 263, 268, 437, 505, 506, 668, 878, 898, 899`
+- `ONLINE_SKIPPED_YOJ_AUTH_REQUIRED`（1 道）：`112`
+- `ONLINE_SKIPPED_PROBLEM_CONTEXT_ACCESS_DENIED`（9 道）：`263, 268, 437, 505, 506, 668, 878, 898, 899`
 - `NO_LOCAL_AC`（5 道）：`714, 1137, 1248, 1650, 1684`
 
 </details>
@@ -47,7 +49,7 @@
 - 已生成题面：`540` 道
 - YOJ 公开列表快照：`484` 道，最近发生变化时间 `2026-12-17T14:31:07Z`；每日任务仍会复核未变化的列表，该可见性证据不替代 Accepted 或 `PUBLIC_READY`
 - YOJ 可见性投影：当前公开 `484` 道；未登录公开列表未列出 `56` 道（登录态列表可能不同）；下线只更新可见性，不降级冻结的 `PUBLIC_READY` 内容
-- 状态统计：发布阶段 `{'PUBLIC_READY': 525, 'RAW_CAPTURED': 10, 'TOPIC_CAPTURED': 5}`；在线复验 `{'NO_LOCAL_AC': 5, 'ONLINE_ACCEPTED': 525, 'ONLINE_SKIPPED_PROBLEM_CONTEXT_ACCESS_DENIED': 10}`（详细表见上方）
+- 状态统计：发布阶段 `{'PUBLIC_READY': 525, 'RAW_CAPTURED': 10, 'TOPIC_CAPTURED': 5}`；在线复验 `{'NO_LOCAL_AC': 5, 'ONLINE_ACCEPTED': 525, 'ONLINE_SKIPPED_PROBLEM_CONTEXT_ACCESS_DENIED': 9, 'ONLINE_SKIPPED_YOJ_AUTH_REQUIRED': 1}`（详细表见上方）
 - 原始代码同步：完整代码 `535/540`，可提交代码 `535/540`；原始归档不等于公开发布版本
 - 公开清洗版本：`525/540` 道通过本地门禁、YOJ Accepted 与源码回收核验
 - 在线复验：已提交 `525/540`，其中 `Accepted` `525`、明确非通过 `0`；当前状态仍标记为在线跳过 `10` 道（按 `data/problems.json` 统计，历史跳过记录不重复计数）
@@ -92,7 +94,7 @@
 | 90 | # 90 . 刷题高手 | [查看题面](%E9%A2%98%E8%A7%A3/0090_%E5%88%B7%E9%A2%98%E9%AB%98%E6%89%8B/0090_%E9%A2%98%E7%9B%AE.md) | [已发布（清洗并核验；在线 `Accepted` #1399664）](%E4%BB%A3%E7%A0%81%E5%BA%93/0090_%E5%88%B7%E9%A2%98%E9%AB%98%E6%89%8B/0090_%E6%8F%90%E4%BA%A4_1189593_cpp-noilinux_%E5%AE%8C%E6%95%B4%E4%BB%A3%E7%A0%81.cpp) | [已发布（可提交形态已核验；在线 `Accepted` #1399664）](%E4%BB%A3%E7%A0%81%E5%BA%93/0090_%E5%88%B7%E9%A2%98%E9%AB%98%E6%89%8B/0090_%E6%8F%90%E4%BA%A4_1189593_cpp-noilinux_%E5%8F%AF%E6%8F%90%E4%BA%A4%E4%BB%A3%E7%A0%81.cpp) | `cpp-noilinux` | [复制并提交](https://scorpascal.github.io/RUC_YOJ/yoj-quick-submit.html?pno=90) | `PUBLIC_READY; ONLINE_ACCEPTED` |
 | 91 | # 91 . 相似乐曲 | [查看题面](%E9%A2%98%E8%A7%A3/0091_%E7%9B%B8%E4%BC%BC%E4%B9%90%E6%9B%B2/0091_%E9%A2%98%E7%9B%AE.md) | [已发布（清洗并核验；在线 `Accepted` #1399665）](%E4%BB%A3%E7%A0%81%E5%BA%93/0091_%E7%9B%B8%E4%BC%BC%E4%B9%90%E6%9B%B2/0091_%E6%8F%90%E4%BA%A4_1158767_cpp_%E5%AE%8C%E6%95%B4%E4%BB%A3%E7%A0%81.cpp) | [已发布（可提交形态已核验；在线 `Accepted` #1399665）](%E4%BB%A3%E7%A0%81%E5%BA%93/0091_%E7%9B%B8%E4%BC%BC%E4%B9%90%E6%9B%B2/0091_%E6%8F%90%E4%BA%A4_1158767_cpp_%E5%8F%AF%E6%8F%90%E4%BA%A4%E4%BB%A3%E7%A0%81.cpp) | `cpp` | [复制并提交](https://scorpascal.github.io/RUC_YOJ/yoj-quick-submit.html?pno=91) | `PUBLIC_READY; ONLINE_ACCEPTED` |
 | 111 | # 111 . Coconuts | [查看题面](%E9%A2%98%E8%A7%A3/0111_Coconuts/0111_%E9%A2%98%E7%9B%AE.md) | [已发布（清洗并核验；在线 `Accepted` #1399666）](%E4%BB%A3%E7%A0%81%E5%BA%93/0111_Coconuts/0111_%E6%8F%90%E4%BA%A4_1196105_c_%E5%AE%8C%E6%95%B4%E4%BB%A3%E7%A0%81.c) | [已发布（可提交形态已核验；在线 `Accepted` #1399666）](%E4%BB%A3%E7%A0%81%E5%BA%93/0111_Coconuts/0111_%E6%8F%90%E4%BA%A4_1196105_c_%E5%8F%AF%E6%8F%90%E4%BA%A4%E4%BB%A3%E7%A0%81.c) | `c` | [复制并提交](https://scorpascal.github.io/RUC_YOJ/yoj-quick-submit.html?pno=111) | `PUBLIC_READY; ONLINE_ACCEPTED` |
-| 112 | 二分查找的递归实现 | [查看题面](%E9%A2%98%E8%A7%A3/0112_%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE%E7%9A%84%E9%80%92%E5%BD%92%E5%AE%9E%E7%8E%B0/0112_%E9%A2%98%E7%9B%AE.md) | [已同步（待清洗；在线跳过 `PROBLEM_CONTEXT_ACCESS_DENIED`）](%E4%BB%A3%E7%A0%81%E5%BA%93/0112_%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE%E7%9A%84%E9%80%92%E5%BD%92%E5%AE%9E%E7%8E%B0/0112_%E6%8F%90%E4%BA%A4_1234760_cpp_%E5%AE%8C%E6%95%B4%E4%BB%A3%E7%A0%81.cpp) | [已同步（提交形态待核验；在线跳过 `PROBLEM_CONTEXT_ACCESS_DENIED`）](%E4%BB%A3%E7%A0%81%E5%BA%93/0112_%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE%E7%9A%84%E9%80%92%E5%BD%92%E5%AE%9E%E7%8E%B0/0112_%E6%8F%90%E4%BA%A4_1234760_cpp_%E5%8F%AF%E6%8F%90%E4%BA%A4%E4%BB%A3%E7%A0%81.cpp) | `cpp` | — | `RAW_CAPTURED; ONLINE_SKIPPED_PROBLEM_CONTEXT_ACCESS_DENIED; NOT_IN_CURRENT_PUBLIC_INDEX` |
+| 112 | 二分查找的递归实现 | [查看题面](%E9%A2%98%E8%A7%A3/0112_%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE%E7%9A%84%E9%80%92%E5%BD%92%E5%AE%9E%E7%8E%B0/0112_%E9%A2%98%E7%9B%AE.md) | [已同步（待清洗；在线跳过 `YOJ_AUTH_REQUIRED`）](%E4%BB%A3%E7%A0%81%E5%BA%93/0112_%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE%E7%9A%84%E9%80%92%E5%BD%92%E5%AE%9E%E7%8E%B0/0112_%E6%8F%90%E4%BA%A4_1234760_cpp_%E5%AE%8C%E6%95%B4%E4%BB%A3%E7%A0%81.cpp) | [已同步（提交形态待核验；在线跳过 `YOJ_AUTH_REQUIRED`）](%E4%BB%A3%E7%A0%81%E5%BA%93/0112_%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE%E7%9A%84%E9%80%92%E5%BD%92%E5%AE%9E%E7%8E%B0/0112_%E6%8F%90%E4%BA%A4_1234760_cpp_%E5%8F%AF%E6%8F%90%E4%BA%A4%E4%BB%A3%E7%A0%81.cpp) | `cpp` | — | `RAW_CAPTURED; ONLINE_SKIPPED_YOJ_AUTH_REQUIRED; NOT_IN_CURRENT_PUBLIC_INDEX` |
 | 113 | # 113 . n皇后 | [查看题面](%E9%A2%98%E8%A7%A3/0113_n%E7%9A%87%E5%90%8E/0113_%E9%A2%98%E7%9B%AE.md) | [已发布（清洗并核验；在线 `Accepted` #1399667）](%E4%BB%A3%E7%A0%81%E5%BA%93/0113_n%E7%9A%87%E5%90%8E/0113_%E6%8F%90%E4%BA%A4_1267474_c_%E5%AE%8C%E6%95%B4%E4%BB%A3%E7%A0%81.c) | [已发布（可提交形态已核验；在线 `Accepted` #1399667）](%E4%BB%A3%E7%A0%81%E5%BA%93/0113_n%E7%9A%87%E5%90%8E/0113_%E6%8F%90%E4%BA%A4_1267474_c_%E5%8F%AF%E6%8F%90%E4%BA%A4%E4%BB%A3%E7%A0%81.c) | `c` | [复制并提交](https://scorpascal.github.io/RUC_YOJ/yoj-quick-submit.html?pno=113) | `PUBLIC_READY; ONLINE_ACCEPTED` |
 | 117 | # 117 . 摘桃子 | [查看题面](%E9%A2%98%E8%A7%A3/0117_%E6%91%98%E6%A1%83%E5%AD%90/0117_%E9%A2%98%E7%9B%AE.md) | [已发布（清洗并核验；在线 `Accepted` #1399668）](%E4%BB%A3%E7%A0%81%E5%BA%93/0117_%E6%91%98%E6%A1%83%E5%AD%90/0117_%E6%8F%90%E4%BA%A4_1267544_c_%E5%AE%8C%E6%95%B4%E4%BB%A3%E7%A0%81.c) | [已发布（可提交形态已核验；在线 `Accepted` #1399668）](%E4%BB%A3%E7%A0%81%E5%BA%93/0117_%E6%91%98%E6%A1%83%E5%AD%90/0117_%E6%8F%90%E4%BA%A4_1267544_c_%E5%8F%AF%E6%8F%90%E4%BA%A4%E4%BB%A3%E7%A0%81.c) | `c` | [复制并提交](https://scorpascal.github.io/RUC_YOJ/yoj-quick-submit.html?pno=117) | `PUBLIC_READY; ONLINE_ACCEPTED` |
 | 118 | # 118 . Fibonacci数列(提高版) | [查看题面](%E9%A2%98%E8%A7%A3/0118_Fibonacci%E6%95%B0%E5%88%97%28%E6%8F%90%E9%AB%98%E7%89%88%29/0118_%E9%A2%98%E7%9B%AE.md) | [已发布（清洗并核验；在线 `Accepted` #1399669）](%E4%BB%A3%E7%A0%81%E5%BA%93/0118_Fibonacci%E6%95%B0%E5%88%97%28%E6%8F%90%E9%AB%98%E7%89%88%29/0118_%E6%8F%90%E4%BA%A4_1141459_c_%E5%AE%8C%E6%95%B4%E4%BB%A3%E7%A0%81.c) | [已发布（可提交形态已核验；在线 `Accepted` #1399669）](%E4%BB%A3%E7%A0%81%E5%BA%93/0118_Fibonacci%E6%95%B0%E5%88%97%28%E6%8F%90%E9%AB%98%E7%89%88%29/0118_%E6%8F%90%E4%BA%A4_1141459_c_%E5%8F%AF%E6%8F%90%E4%BA%A4%E4%BB%A3%E7%A0%81.c) | `c` | [复制并提交](https://scorpascal.github.io/RUC_YOJ/yoj-quick-submit.html?pno=118) | `PUBLIC_READY; ONLINE_ACCEPTED` |
